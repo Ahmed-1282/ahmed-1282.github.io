@@ -6,1609 +6,971 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ahmed Baig | Software Engineer</title>
   <meta name="description"
-    content="Ahmed Baig - Software Engineer specializing in scalable backend systems, cloud-native technologies, and full-stack development." />
+    content="Ahmed Baig is a software engineer in Islamabad who builds web products end to end with TypeScript, Node.js, NestJS, PostgreSQL, React and Next.js." />
+  <meta name="author" content="Ahmed Baig" />
+  <meta name="theme-color" content="#0c0c0b" />
+  <link rel="canonical" href="https://ahmed-1282.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ahmed Baig | Software Engineer" />
+  <meta property="og:description"
+    content="Software engineer building web products end to end. TypeScript, Node.js, NestJS, PostgreSQL, React, Next.js." />
+  <meta property="og:url" content="https://ahmed-1282.github.io/" />
+  <meta property="og:image" content="https://ahmed-1282.github.io/images/Ahmed.jpg" />
+  <meta name="twitter:card" content="summary" />
   <link rel="icon"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='grad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' stop-color='%2306b6d4'/><stop offset='100%25' stop-color='%238b5cf6'/></linearGradient></defs><circle cx='50' cy='50' r='45' fill='url(%23grad)'/><text x='50' y='65' font-family='monospace' font-size='45' font-weight='bold' text-anchor='middle' fill='white'>AB</text></svg>" />
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230c0c0b'/><text x='50' y='67' font-family='monospace' font-size='46' font-weight='bold' text-anchor='middle' fill='%23ff5a36'>ab</text></svg>" />
+  <script>
+    (function () {
+      var t;
+      try { t = localStorage.getItem("theme"); } catch (e) { }
+      if (!t) t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", t);
+      document.documentElement.classList.add("js");
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap"
     rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ahmed Baig",
+    "jobTitle": "Software Engineer",
+    "worksFor": { "@type": "Organization", "name": "BaKhabar Kissan" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "FAST-NUCES Islamabad" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Islamabad", "addressCountry": "PK" },
+    "url": "https://ahmed-1282.github.io/",
+    "sameAs": [
+      "https://github.com/Ahmed-1282",
+      "https://linkedin.com/in/ahmedbaig1282",
+      "https://medium.com/@ahmedbaig137"
+    ]
+  }
+  </script>
 </head>
 
 <body>
-  <script>document.body.classList.add('js-loaded');</script>
-  <!-- Header -->
-  <header id="header">
-    <div class="container header-content">
-      <a href="#" class="logo">
-        <span class="logo-icon">AB</span>
-        <span class="logo-text">Ahmed Baig</span>
+  <a class="skip" href="#work">Skip to content</a>
+
+  <header class="top" id="top">
+    <div class="wrap top-in">
+      <a href="#" class="brand" aria-label="Ahmed Baig, back to top">
+        <span class="brand-mark">ab</span>
+        <span class="brand-name">Ahmed Baig</span>
       </a>
-      <nav id="nav">
-        <ul class="nav-links">
-          <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="#experience" class="nav-link">Experience</a></li>
-          <li><a href="#projects" class="nav-link">Projects</a></li>
-          <li><a href="#skills" class="nav-link">Skills</a></li>
-          <li><a href="#certifications" class="nav-link">Certifications</a></li>
-          <li><a href="#blogs" class="nav-link">Case Studies</a></li>
-          <li class="nav-activity"><a href="#activity" class="nav-link">Activity</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#writing">Writing</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
       </nav>
-      <div class="header-actions">
-        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
-          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="5" />
-            <line x1="12" y1="1" x2="12" y2="3" />
-            <line x1="12" y1="21" x2="12" y2="23" />
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
-            <line x1="1" y1="12" x2="3" y2="12" />
-            <line x1="21" y1="12" x2="23" y2="12" />
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
-          </svg>
-          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />
-          </svg>
+      <div class="top-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Switch colour theme">
+          <svg class="i-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2" /><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M5.3 18.7l1.5-1.5M17.2 6.8l1.5-1.5" /></svg>
+          <svg class="i-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z" /></svg>
         </button>
-        <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">
-          <span></span>
-          <span></span>
-          <span></span>
+        <button id="menu-toggle" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section class="hero">
-    <div class="container hero-content">
-      <div class="hero-text">
-        <p class="hero-greeting">
-          <span class="mono">Hello, I'm</span>
-        </p>
-        <h1 class="hero-name">Ahmed Baig<span class="accent-dot">.</span></h1>
-        <h2 class="hero-title">
-          <span class="typing-wrapper">
-            <span id="typed-text"></span><span class="cursor">|</span>
-          </span>
-        </h2>
-        <p class="hero-description">
-          I build scalable backend systems and interactive frontend applications
-          using modern frameworks and cloud-native technologies. Focused on
-          writing clean, performant code that ships.
-        </p>
-        <div class="hero-cta">
-          <a href="#contact" class="btn btn-primary">Get In Touch</a>
-          <a href="#projects" class="btn btn-outline">View My Work</a>
-          <div class="resume-picker">
-            <button type="button" id="resume-trigger" class="btn btn-ghost" aria-haspopup="true" aria-expanded="false" aria-controls="resume-options">
-              <i class="fas fa-download"></i> Resume <i class="fas fa-chevron-down resume-caret"></i>
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-meta">
+          <span class="status"><i></i>Open to new opportunities</span>
+          <span class="mono dim">Islamabad, PK <span id="local-time"></span></span>
+        </div>
+
+        <h1 class="hero-title">
+          I build <em>web products</em> end to end, from the <em>database</em> to the <em>interface</em>.
+        </h1>
+
+        <div class="hero-foot">
+          <div class="hero-who">
+            <img src="./images/Ahmed.jpg" alt="Portrait of Ahmed Baig" width="72" height="72" />
+            <p>
+              I'm <strong>Ahmed Baig</strong>, a software engineer currently at
+              <a href="https://bkk.ag/" target="_blank" rel="noopener noreferrer">BaKhabar Kissan</a>.
+              I work across the stack: NestJS, Node.js and PostgreSQL on the server, React and Next.js on the front end.
+            </p>
+          </div>
+          <div class="hero-cta">
+            <a href="mailto:ahmedbaig137@gmail.com" class="btn btn-solid">Email me <span aria-hidden="true">↗</span></a>
+            <div class="picker" id="resume-picker">
+              <button type="button" class="btn btn-line" id="resume-trigger" aria-haspopup="true" aria-expanded="false" aria-controls="resume-options">
+                Resume <span class="caret" aria-hidden="true">▾</span>
+              </button>
+              <div class="picker-menu" id="resume-options" role="menu" aria-label="Choose a resume">
+                <a role="menuitem" href="./Resume/Ahmed_Baig_Backend_CV.pdf" download="Ahmed Baig - Backend Engineer.pdf">Backend Engineer <span class="mono dim">PDF</span></a>
+                <a role="menuitem" href="./Resume/Ahmed_Baig_FS_CV.pdf" download="Ahmed Baig - Full Stack Engineer.pdf">Full Stack Engineer <span class="mono dim">PDF</span></a>
+              </div>
+            </div>
+            <a href="https://github.com/Ahmed-1282" target="_blank" rel="noopener noreferrer" class="btn btn-text">GitHub</a>
+            <a href="https://linkedin.com/in/ahmedbaig1282" target="_blank" rel="noopener noreferrer" class="btn btn-text">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proof -->
+    <section class="proof" aria-label="Selected results">
+      <div class="wrap proof-grid">
+        <div class="proof-item reveal">
+          <p class="proof-num">40<span class="arrow">→</span>3<small>min</small></p>
+          <p class="proof-label">Refresh time on 500k+ records after replacing materialized views with incremental sync tables</p>
+        </div>
+        <div class="proof-item reveal">
+          <p class="proof-num">80k<small>+</small></p>
+          <p class="proof-label">Data items served in a single API call after query and algorithm work at QLU.ai</p>
+        </div>
+        <div class="proof-item reveal">
+          <p class="proof-num">60</p>
+          <p class="proof-label">Public repositories on GitHub, from backend services to full-stack apps</p>
+        </div>
+        <div class="proof-item reveal">
+          <p class="proof-num">65</p>
+          <p class="proof-label">Automated end-to-end tests guarding the Centralized Auth platform</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected work -->
+    <section id="work" class="section">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow mono">Selected work</p>
+          <h2>Products and systems I've built</h2>
+        </header>
+
+        <!-- 01 Dialer -->
+        <article class="work reveal">
+          <div class="work-media">
+            <button type="button" class="shot shot-light" aria-label="Open Dialer gallery" data-gallery='["./Project/Dialer/1.png","./Project/Dialer/2.png","./Project/Dialer/3.png","./Project/Dialer/4.png","./Project/Dialer/5.png","./Project/Dialer/6.png"]'>
+              <img src="./Project/Dialer/1.png" alt="Dialer dashboard with call analytics, transcription and an active call" loading="lazy" width="1544" height="1010" />
             </button>
-            <div id="resume-options" class="resume-options" role="menu" aria-label="Choose a resume">
-              <a href="./Resume/Ahmed_Baig_Backend_CV.pdf" download="Ahmed Baig - Backend Engineer.pdf" class="resume-option" role="menuitem">
-                <i class="fas fa-server"></i> Backend Engineer
-              </a>
-              <a href="./Resume/Ahmed_Baig_FS_CV.pdf" download="Ahmed Baig - Full Stack Engineer.pdf" class="resume-option" role="menuitem">
-                <i class="fas fa-layer-group"></i> Full Stack Engineer
-              </a>
+          </div>
+          <div class="work-body">
+            <p class="work-idx mono">01 <span>QLU.ai</span></p>
+            <h3>Dialer</h3>
+            <p class="work-sub">VoIP communication platform</p>
+            <p>
+              Voice calls, messaging and voicemail on top of Twilio, with webhook handling for real-time call events,
+              automated contact sync via CSV upload, live analytics and transcription endpoints. I worked across the
+              stack, from the NestJS services to the React UI for contacts, notes and messaging.
+            </p>
+            <ul class="facts">
+              <li>Incoming and outgoing calls via Twilio</li>
+              <li>Real-time updates over WebSockets</li>
+              <li>80k+ items handled in one API call</li>
+            </ul>
+            <p class="stack mono">NestJS · React · React Query · PostgreSQL · Twilio · Socket.io</p>
+            <div class="work-links">
+              <a href="https://www.qlu.ai/dialer" target="_blank" rel="noopener noreferrer">Product <span aria-hidden="true">↗</span></a>
+              <button type="button" class="link-btn" data-gallery='["./Project/Dialer/1.png","./Project/Dialer/2.png","./Project/Dialer/3.png","./Project/Dialer/4.png","./Project/Dialer/5.png","./Project/Dialer/6.png"]'>Gallery (6)</button>
             </div>
           </div>
-        </div>
-        <div class="hero-links">
-          <a href="https://github.com/Ahmed-1282" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-          <a href="https://linkedin.com/in/ahmedbaig1282" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i
-              class="fab fa-linkedin"></i></a>
-          <a href="https://medium.com/@ahmedbaig137" target="_blank" rel="noopener noreferrer" aria-label="Medium"><i class="fab fa-medium"></i></a>
-          <a href="mailto:ahmedbaig137@gmail.com" aria-label="Email"><i class="far fa-envelope"></i></a>
-          <a href="tel:+923345220789" aria-label="Phone"><i class="fas fa-phone-alt"></i></a>
-        </div>
-      </div>
-      <div class="hero-visual">
-        <div class="hero-image-wrapper">
-          <img src="./images/Ahmed.jpg" alt="Ahmed Baig" class="hero-image" loading="eager" onload="this.classList.add('loaded')" />
-          <div class="hero-image-border"></div>
-        </div>
-      </div>
-    </div>
-    <div class="hero-scroll-indicator">
-      <span>Scroll</span>
-      <div class="scroll-line"></div>
-    </div>
-  </section>
+        </article>
 
-  <!-- About -->
-  <section id="about" class="section">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-label mono">01. About</span>
-        <h2 class="section-title">About Me</h2>
-      </div>
-      <div class="about-content reveal">
-        <div class="about-text">
-          <p>
-            I'm a Software Engineer with a Bachelor's degree in Computer Science from
-            <strong>FAST-NUCES Islamabad</strong>, with experience in designing, developing, and
-            maintaining full stack web applications. I specialize in building robust backend systems,
-            crafting user-friendly frontend interfaces, and ensuring seamless integration between the two.
-          </p>
-          <p>
-            With hands-on experience across development and deployment, I'm passionate about creating
-            efficient, reliable, and secure software solutions that drive meaningful impact.
-          </p>
-        </div>
-        <div class="about-stats">
-          <div class="stat-card">
-            <span class="stat-number" data-count="3">0</span><span class="stat-suffix">+</span>
-            <span class="stat-label">Years Experience</span>
-          </div>
-          <div class="stat-card">
-            <span class="stat-number" data-count="13">0</span><span class="stat-suffix">+</span>
-            <span class="stat-label">Projects Built</span>
-          </div>
-          <div class="stat-card">
-            <span class="stat-number" data-count="6">0</span><span class="stat-suffix"></span>
-            <span class="stat-label">Companies</span>
-          </div>
-          <div class="stat-card">
-            <span class="stat-number" data-count="9">0</span><span class="stat-suffix"></span>
-            <span class="stat-label">Certifications</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Experience -->
-  <section id="experience" class="section section-alt">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-label mono">02. Experience</span>
-        <h2 class="section-title">Where I've Worked</h2>
-      </div>
-
-      <div class="experience-list">
-        <!-- Backend Specialist -->
-        <div class="exp-card reveal">
-          <div class="exp-header">
-            <div class="exp-meta">
-              <h3 class="exp-role">Backend Specialist</h3>
-              <a href="https://bkk.ag/" target="_blank" rel="noopener noreferrer" class="exp-company">@ BaKhabar Kissan <span class="exp-location">Islamabad, Pakistan</span></a>
+        <!-- 02 Centralized Auth -->
+        <article class="work work-flip reveal">
+          <div class="work-media">
+            <div class="panel" aria-hidden="true">
+              <p class="panel-title mono">request &rarr; guard chain</p>
+              <ol class="chain">
+                <li><span>Correlation ID</span><b>trace</b></li>
+                <li><span>Throttle guard</span><b>60/min</b></li>
+                <li><span>JWT guard</span><b>authn</b></li>
+                <li><span>Roles guard</span><b>rbac</b></li>
+                <li><span>Permissions guard</span><b>pbac</b></li>
+                <li class="ok"><span>Controller</span><b>200</b></li>
+              </ol>
             </div>
-            <span class="exp-date mono">Jun 2025 — Present</span>
           </div>
-          <ul class="exp-details">
-            <li>Designing end-to-end database and system flow architectures for scalable applications</li>
-            <li>Developing high-performance backend systems and APIs using Node.js, NestJS, and Python</li>
-            <li>Engineering complex ETL pipelines for reliable data extraction and transformation</li>
-            <li>Leading deep-dive optimizations — advanced SQL, PostGIS spatial queries, materialized views</li>
-            <li>Driving ecosystem-wide performance optimization across 9 projects</li>
-            <li>Spearheading complete backend architecture for 5 key projects and frontend for 3 portals (React)</li>
+          <div class="work-body">
+            <p class="work-idx mono">02 <span>Open source</span></p>
+            <h3>Centralized Auth</h3>
+            <p class="work-sub">Multi-tenant authentication and authorization platform</p>
+            <p>
+              One auth backend for many dashboards and partners. JWT access and refresh tokens with rotation,
+              dashboard-scoped RBAC with direct permission overrides, partner-level feature toggles, API key
+              management, rate limiting, caching and request correlation tracing.
+            </p>
+            <ul class="facts">
+              <li>16-table PostgreSQL schema</li>
+              <li>65 E2E tests, GitHub Actions CI</li>
+              <li>Throttle, JWT, Roles and Permissions guards in order</li>
+            </ul>
+            <p class="stack mono">NestJS · TypeORM · PostgreSQL · Redis · JWT · Jest · Docker</p>
+            <div class="work-links">
+              <a href="https://github.com/Ahmed-1282/centralized-auth" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span></a>
+              <a href="https://medium.com/@ahmedbaig137/when-just-use-auth0-stops-being-the-right-answer-building-a-custom-rbac-pbac-module-for-a-6d3d7529978b" target="_blank" rel="noopener noreferrer">Case study <span aria-hidden="true">↗</span></a>
+              <button type="button" class="link-btn" data-gallery='["./Project/Centralized-auth/1.jpg","./Project/Centralized-auth/2.png","./Project/Centralized-auth/3.png","./Project/Centralized-auth/4.png","./Project/Centralized-auth/5.png"]'>Gallery (5)</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03 Sugar Mill GIS -->
+        <article class="work reveal">
+          <div class="work-media">
+            <button type="button" class="shot" aria-label="Open Sugar Mill GIS gallery" data-gallery='["./Project/sugarmill/1.png","./Project/sugarmill/2.png","./Project/sugarmill/3.png","./Project/sugarmill/4.png","./Project/sugarmill/5.png","./Project/sugarmill/6.png"]'>
+              <img src="./Project/sugarmill/1.png" alt="Sugar Mill GIS dashboard with harvest map and circle-wise analytics" loading="lazy" width="1915" height="872" />
+            </button>
+          </div>
+          <div class="work-body">
+            <p class="work-idx mono">03 <span>BaKhabar Kissan</span></p>
+            <h3>Sugar Mill GIS</h3>
+            <p class="work-sub">Geospatial mill management platform</p>
+            <p>
+              A multi-service platform (mill backend plus field survey service) using PostGIS spatial queries for
+              boundary analysis, overlap detection and harvest tracking. Disease and pest classification on crop
+              samples, S3-backed survey images with EXIF geotagging, and Excel and PDF reporting.
+            </p>
+            <ul class="facts">
+              <li>60k+ crop samples</li>
+              <li>RBAC with multi-tenant mill isolation</li>
+              <li>WMS dashboards with circle-wise analytics</li>
+            </ul>
+            <p class="stack mono">NestJS · TypeORM · Next.js · PostgreSQL · PostGIS · GeoServer · AWS S3</p>
+            <div class="work-links">
+              <a href="https://scm-gis.bkk.ag" target="_blank" rel="noopener noreferrer">Live <span aria-hidden="true">↗</span></a>
+              <button type="button" class="link-btn" data-gallery='["./Project/sugarmill/1.png","./Project/sugarmill/2.png","./Project/sugarmill/3.png","./Project/sugarmill/4.png","./Project/sugarmill/5.png","./Project/sugarmill/6.png"]'>Gallery (6)</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 04 CollabDocs -->
+        <article class="work work-flip reveal">
+          <div class="work-media">
+            <div class="panel" aria-hidden="true">
+              <p class="panel-title mono">what the editor does</p>
+              <table class="guards">
+                <tr><th>Editing</th><td class="mono">TipTap rich text</td></tr>
+                <tr><th>Saving</th><td class="mono">autosave, last write wins</td></tr>
+                <tr><th>Import</th><td class="mono">.txt / .md / .docx</td></tr>
+                <tr><th>Sharing</th><td class="mono">viewer or editor</td></tr>
+              </table>
+              <p class="panel-note mono">20 tests, access matrix included</p>
+            </div>
+          </div>
+          <div class="work-body">
+            <p class="work-idx mono">04 <span>Open source</span></p>
+            <h3>CollabDocs</h3>
+            <p class="work-sub">Shared rich-text document editor</p>
+            <p>
+              A full-stack document editor built front to back in Next.js. Documents autosave as you type, existing
+              .txt, .md and .docx files can be imported, and each document can be shared with other people as a
+              viewer or an editor. Sign-in is mocked with demo accounts so the sharing model is easy to try.
+            </p>
+            <ul class="facts">
+              <li>Next.js 16 and React 19 with a TipTap 3 editor</li>
+              <li>Prisma on Neon Postgres</li>
+              <li>20 Vitest tests, including the access matrix</li>
+            </ul>
+            <p class="stack mono">Next.js · React · TipTap · Prisma · PostgreSQL · Vitest</p>
+            <div class="work-links">
+              <a href="https://collabdocs-orcin.vercel.app" target="_blank" rel="noopener noreferrer">Live <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/Ahmed-1282/collabdocs" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 05 Wallet Portal -->
+        <article class="work reveal">
+          <div class="work-media">
+            <div class="panel" aria-hidden="true">
+              <p class="panel-title mono">how money is kept safe</p>
+              <table class="guards">
+                <tr><th>Transaction</th><td class="mono">BEGIN / COMMIT</td></tr>
+                <tr><th>Row lock</th><td class="mono">SELECT ... FOR UPDATE</td></tr>
+                <tr><th>Idempotency</th><td class="mono">UNIQUE(reference_id)</td></tr>
+                <tr><th>Floor</th><td class="mono">CHECK(balance_minor &gt;= 0)</td></tr>
+              </table>
+              <p class="panel-note mono">10 concurrent debits &rarr; balance lands on exactly 0</p>
+            </div>
+          </div>
+          <div class="work-body">
+            <p class="work-idx mono">05 <span>Open source</span></p>
+            <h3>Operations Wallet Portal</h3>
+            <p class="work-sub">Wallet console with an immutable ledger</p>
+            <p>
+              A full-stack wallet operations console: user accounts, wallets, credit and debit, and daily reporting.
+              Every movement writes a ledger row with the balance before and after. Balances are stored in minor
+              units, debits take a row-level lock, and a repeated reference returns the original transaction
+              instead of charging twice.
+            </p>
+            <ul class="facts">
+              <li>13 integration tests on real PostgreSQL</li>
+              <li>Concurrency and replay cases covered</li>
+              <li>Swagger docs, Docker Compose setup</li>
+            </ul>
+            <p class="stack mono">NestJS · TypeORM · PostgreSQL · Next.js · Docker</p>
+            <div class="work-links">
+              <a href="https://github.com/Ahmed-1282/mini-operations-wallet-portal" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- More projects -->
+        <header class="sub-head reveal">
+          <h3>More projects</h3>
+          <p class="mono dim">14 more</p>
+        </header>
+
+        <ul class="index reveal">
+          <li>
+            <a href="https://github.com/Ahmed-1282/n8n-finance-ai" target="_blank" rel="noopener noreferrer">
+              <span class="index-name">AI Financial Analyst</span>
+              <span class="index-desc">Scheduled n8n pipeline that reads Yahoo Finance RSS feeds, summarises macro trends with Gemini and posts a daily briefing to Discord.</span>
+              <span class="index-stack mono">n8n · Docker · Gemini</span>
+              <span class="index-go mono">Source ↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Ahmed-1282/Smart-Code-Reviewer" target="_blank" rel="noopener noreferrer">
+              <span class="index-name">Smart Code Reviewer</span>
+              <span class="index-desc">CLI that sends a JavaScript file to Gemini 2.5 Flash and returns a scored Markdown review of readability, structure and security.</span>
+              <span class="index-stack mono">Node.js · Gemini</span>
+              <span class="index-go mono">Source ↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://stratoflow.io/" target="_blank" rel="noopener noreferrer">
+              <span class="index-name">Stratoflow</span>
+              <span class="index-desc">A side startup I co-founded, and its site: an engineering studio for backend systems, AI pipelines and data platforms.</span>
+              <span class="index-stack mono">TypeScript · Next.js · pgvector · AWS</span>
+              <span class="index-go mono">Live ↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.skyewaze.com/" target="_blank" rel="noopener noreferrer">
+              <span class="index-name">Skyewaze</span>
+              <span class="index-desc">Website for a US media strategy and advertising agency: Connected TV and streaming, search, social and YouTube campaigns, with an interactive reach estimator and meeting booking.</span>
+              <span class="index-stack mono">Next.js · React</span>
+              <span class="index-go mono">Live ↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://mari-gis.bkk.ag" target="_blank" rel="noopener noreferrer">
+              <span class="index-name">Crop Monitoring GIS</span>
+              <span class="index-desc">Precision agriculture platform that brings GeoServer map layers, NDVI satellite imagery and weather APIs together over 3,000+ farmer records.</span>
+              <span class="index-stack mono">Node.js · React · PostGIS</span>
+              <span class="index-go mono">Live ↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://re-monitoring-gis.bkk.ag/" target="_blank" rel="noopener noreferrer">
+              <span class="index-name">Remote Crop Monitoring</span>
+              <span class="index-desc">Remote sensing dashboard on a NestJS backend with GeoServer, NDVI imagery, weather APIs and automated E2E tests.</span>
+              <span class="index-stack mono">NestJS · Next.js · PostGIS</span>
+              <span class="index-go mono">Live ↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Ahmed-1282/Flexible-Transaction-Fee-System" target="_blank" rel="noopener noreferrer">
+              <span class="index-name">Flexible Fee System</span>
+              <span class="index-desc">Configurable transaction fee logic across jurisdictions, user segments and promotions, built during the Fasset fellowship.</span>
+              <span class="index-stack mono">Node.js · Express · PostgreSQL</span>
+              <span class="index-go mono">Source ↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Ahmed-1282/TranspaRent" target="_blank" rel="noopener noreferrer">
+              <span class="index-name">TranspaRent</span>
+              <span class="index-desc">Final year project: a rental marketplace where agreements are managed through smart contracts.</span>
+              <span class="index-stack mono">React · Node.js · Solidity</span>
+              <span class="index-go mono">Source ↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Ahmed-1282/chat-app" target="_blank" rel="noopener noreferrer">
+              <span class="index-name">Real-Time Chat</span>
+              <span class="index-desc">Instant messaging with multi-user group channels on the PERN stack.</span>
+              <span class="index-stack mono">React · Node.js · Socket.io</span>
+              <span class="index-go mono">Source ↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://m-greens.webflow.io/" target="_blank" rel="noopener noreferrer">
+              <span class="index-name">mGreens</span>
+              <span class="index-desc">IoT microgreens monitoring with alerts on soil moisture, temperature and growth conditions.</span>
+              <span class="index-stack mono">AWS IoT · Lambda · DynamoDB</span>
+              <span class="index-go mono">Live ↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Ahmed-1282/Doctor-Appointment-System" target="_blank" rel="noopener noreferrer">
+              <span class="index-name">Doctor Appointments</span>
+              <span class="index-desc">Microservices app with containerised services, CI/CD and cross-service communication.</span>
+              <span class="index-stack mono">Node.js · Flask · Kubernetes</span>
+              <span class="index-go mono">Source ↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Ahmed-1282/Decentralized-Cafeteria-Shopping-System" target="_blank" rel="noopener noreferrer">
+              <span class="index-name">DeCafe</span>
+              <span class="index-desc">Cafeteria ordering with ERC20 token payments and loyalty rewards.</span>
+              <span class="index-stack mono">React · Solidity · Truffle</span>
+              <span class="index-go mono">Source ↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Ahmed-1282/Transport-and-Tourism-MERN-app" target="_blank" rel="noopener noreferrer">
+              <span class="index-name">Travel Platform</span>
+              <span class="index-desc">Transport and tourism app with schedules, trip planning and Stripe payments.</span>
+              <span class="index-stack mono">React · Express · MongoDB</span>
+              <span class="index-go mono">Source ↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Ahmed-1282/Pet-Store-Management-System" target="_blank" rel="noopener noreferrer">
+              <span class="index-name">Pet Store</span>
+              <span class="index-desc">MERN app for inventory, orders and customers, containerised with Docker.</span>
+              <span class="index-stack mono">React · Express · MongoDB</span>
+              <span class="index-go mono">Source ↗</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section section-tint">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow mono">Experience</p>
+          <h2>Where I've worked</h2>
+        </header>
+
+        <ol class="roles">
+          <li class="role reveal">
+            <p class="role-when mono">Jun 2025 to now</p>
+            <div class="role-main">
+              <h3>Backend Specialist <a href="https://bkk.ag/" target="_blank" rel="noopener noreferrer">BaKhabar Kissan ↗</a></h3>
+              <p class="role-where mono">Islamabad, Pakistan</p>
+              <ul>
+                <li>Design database and system-flow architecture end to end, and build the APIs on top with Node.js, NestJS and Python.</li>
+                <li>Lead performance work in PostgreSQL: advanced SQL, PostGIS spatial queries, spatial indexing and materialized views.</li>
+                <li>Build ETL pipelines that extract and transform large agricultural and geospatial datasets across services.</li>
+                <li>Own backend architecture for 5 key projects and front-end delivery for 3 portals in React and Next.js, with optimization work across 9 projects.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="role reveal">
+            <p class="role-when mono">Aug 2024 to May 2025</p>
+            <div class="role-main">
+              <h3>Full Stack Engineer <a href="https://www.qlu.ai/" target="_blank" rel="noopener noreferrer">QLU.ai ↗</a></h3>
+              <p class="role-where mono">Islamabad, Pakistan</p>
+              <ul>
+                <li>Designed call and messaging systems on Twilio, including webhook handling for real-time events.</li>
+                <li>Optimized an API to handle 80,000+ data items in a single call through algorithmic and database-level changes.</li>
+                <li>Shipped production features with NestJS, React, React Query and PostgreSQL, and built a real-time chat on WebSockets.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="role reveal">
+            <p class="role-when mono">Jun 2024 to Aug 2024</p>
+            <div class="role-main">
+              <h3>Fellowship Associate, Backend <a href="https://www.fasset.com/" target="_blank" rel="noopener noreferrer">Fasset ↗</a></h3>
+              <p class="role-where mono">Islamabad, Pakistan</p>
+              <ul>
+                <li>Contributed to a Flexible Transaction Fee System: fee calculation logic, JWT auth, Redis caching and input validation with Sequelize on PostgreSQL.</li>
+                <li>Worked in an MVC backend alongside Fasset's national and international teams.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+
+        <div class="earlier reveal">
+          <p class="mono dim">Earlier</p>
+          <ul>
+            <li><span>Teaching Assistant, Web Programming</span><span>FAST-NUCES</span><span class="mono">Feb 2024 to Jun 2024</span></li>
+            <li><span>Backend Development Intern <em>(top 15 of 13,000 candidates)</em></span><span>MRS Technologies</span><span class="mono">Jul 2023 to Aug 2023</span></li>
+            <li><span>Web Development Intern</span><span>Musketeers Tech</span><span class="mono">Aug 2022 to Sep 2022</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Writing -->
+    <section id="writing" class="section">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow mono">Writing</p>
+          <h2>Engineering case studies</h2>
+        </header>
+
+        <ul class="posts reveal">
+          <li>
+            <a href="https://medium.com/@ahmedbaig137/how-we-re-architected-a-live-system-without-ever-taking-it-offline-1d985fa449f7" target="_blank" rel="noopener noreferrer">
+              <span class="post-date mono">Jun 2026 · 6 min</span>
+              <span class="post-main">
+                <span class="post-title">How We Re-Architected a Live System Without Ever Taking It Offline</span>
+                <span class="post-sum">Running old and new architectures in parallel, moving from mutable state to an append-only event log, and reconciling row by row so the cutover became the boring part.</span>
+              </span>
+              <span class="post-go" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://medium.com/@ahmedbaig137/when-just-use-auth0-stops-being-the-right-answer-building-a-custom-rbac-pbac-module-for-a-6d3d7529978b" target="_blank" rel="noopener noreferrer">
+              <span class="post-date mono">Apr 2026 · 7 min</span>
+              <span class="post-main">
+                <span class="post-title">When "Just Use Auth0" Stops Being the Right Answer</span>
+                <span class="post-sum">Building a custom RBAC and PBAC module for a multi-tenant platform: a JWT, Roles and Permissions guard chain, rotating refresh tokens and partner-level feature toggles.</span>
+              </span>
+              <span class="post-go" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://medium.com/@ahmedbaig137/from-40-minutes-to-3-minutes-replacing-materialized-views-with-a-sync-table-architecture-96ffbbac1d32" target="_blank" rel="noopener noreferrer">
+              <span class="post-date mono">Apr 2026 · 5 min</span>
+              <span class="post-main">
+                <span class="post-title">From 40 Minutes to 3 Minutes: Replacing Materialized Views with a Sync Table Architecture</span>
+                <span class="post-sum">A full materialized view refresh was costing 40 minutes of downtime on 500k+ records. Incremental sync tables brought it to 3 minutes with none.</span>
+              </span>
+              <span class="post-go" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://medium.com/@ahmedbaig137/most-backend-teams-adding-ai-to-their-stack-make-the-same-architectural-mistake-on-day-one-44b1fa81c34e" target="_blank" rel="noopener noreferrer">
+              <span class="post-date mono">Apr 2026 · 4 min</span>
+              <span class="post-main">
+                <span class="post-title">Building a Hybrid Search Engine with PostgreSQL and pgvector</span>
+                <span class="post-sum">Why dual-database AI stacks break under hybrid queries, and how keeping embeddings in Postgres gives ACID-safe semantic search in one SQL statement.</span>
+              </span>
+              <span class="post-go" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://medium.com/@ahmedbaig137/why-n8n-is-the-fastest-way-to-ship-an-ai-automation-367e44a3086d" target="_blank" rel="noopener noreferrer">
+              <span class="post-date mono">Apr 2026 · 4 min</span>
+              <span class="post-main">
+                <span class="post-title">Why n8n Is the Fastest Way to Ship an AI Automation</span>
+                <span class="post-sum">A self-hosted n8n, Gemini and Discord pipeline that delivers a daily financial briefing, and when visual workflows beat hand-rolled scripts.</span>
+              </span>
+              <span class="post-go" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
+        <p class="more reveal"><a href="https://medium.com/@ahmedbaig137" target="_blank" rel="noopener noreferrer">All posts on Medium <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section-tint">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow mono">About</p>
+          <h2>The short version</h2>
+        </header>
+
+        <div class="about reveal">
+          <div class="about-text">
+            <p class="lead">
+              I'm a software engineer from Islamabad with a BS in Computer Science from FAST-NUCES (2020 to 2024).
+              I work across the whole product, from schemas, queries and permissions to the React and Next.js
+              screens people actually use.
+            </p>
+            <p>
+              Day to day I design databases and APIs and ship the web portals on top of them at BaKhabar Kissan,
+              an agritech company. Before that I built calling and messaging across the stack at QLU.ai and worked
+              on fee logic at Fasset. On the side I co-founded Stratoflow,
+              a small engineering studio, and I write up what I learn.
+            </p>
+          </div>
+
+          <dl class="toolbox">
+            <div><dt>Languages</dt><dd>TypeScript, JavaScript, Python, SQL</dd></div>
+            <div><dt>Frontend</dt><dd>React, Next.js, React Query</dd></div>
+            <div><dt>Backend</dt><dd>Node.js, NestJS, Express, REST, GraphQL, WebSockets, Swagger / OpenAPI</dd></div>
+            <div><dt>Data</dt><dd>PostgreSQL, PostGIS, pgvector, Redis, MongoDB, DynamoDB, TypeORM, Sequelize, Prisma</dd></div>
+            <div><dt>Cloud &amp; DevOps</dt><dd>AWS (Lambda, S3, Cognito), Docker, Kubernetes, GitHub Actions, Terraform</dd></div>
+            <div><dt>Also</dt><dd>GeoServer, Twilio, Jest, n8n, Gemini API, Solidity</dd></div>
+          </dl>
+        </div>
+
+        <div class="creds reveal">
+          <h3>Certifications</h3>
+          <ul>
+            <li><a href="https://verify.skilljar.com/c/umzbf3frypq4" target="_blank" rel="noopener noreferrer"><span>Claude Code in Action</span><span class="mono dim">Anthropic · Aug 2026 ↗</span></a></li>
+            <li><a href="https://verify.skilljar.com/c/y2uzin68e4y2" target="_blank" rel="noopener noreferrer"><span>AI Fluency: Framework &amp; Foundations</span><span class="mono dim">Anthropic · Aug 2026 ↗</span></a></li>
+            <li><a href="https://www.credly.com/badges/13d47a3e-cd34-48f0-ba44-1b7115d5c465/linked_in?t=tjao0r" target="_blank" rel="noopener noreferrer"><span>Serverless Knowledge Badge</span><span class="mono dim">AWS · Aug 2026 ↗</span></a></li>
+            <li><a href="./images/aws-Introduction%20to%20Generative%20AI.png" target="_blank" rel="noopener noreferrer"><span>Introduction to Generative AI: Art of the Possible</span><span class="mono dim">AWS · Jul 2026</span></a></li>
+            <li><a href="./images/remote-sensing-certificate.png" target="_blank" rel="noopener noreferrer"><span>Fundamentals of Remote Sensing</span><span class="mono dim">NASA · Jun 2025</span></a></li>
+            <li><a href="https://www.credly.com/badges/dddaecf3-8315-4be4-b875-5ed9aa1d952a/linked_in_profile" target="_blank" rel="noopener noreferrer"><span>AWS Academy Graduate: Microservices and CI/CD Pipeline Builders</span><span class="mono dim">AWS · Apr 2024 ↗</span></a></li>
+            <li><a href="https://www.freecodecamp.org/certification/fccd082daae-36f2-44d7-9bb0-99c500b1198b/back-end-development-and-apis" target="_blank" rel="noopener noreferrer"><span>Back End Development and APIs</span><span class="mono dim">freeCodeCamp · Jun 2023 ↗</span></a></li>
+            <li><a href="https://www.freecodecamp.org/certification/fccd082daae-36f2-44d7-9bb0-99c500b1198b/javascript-algorithms-and-data-structures" target="_blank" rel="noopener noreferrer"><span>JavaScript Algorithms and Data Structures</span><span class="mono dim">freeCodeCamp · Aug 2022 ↗</span></a></li>
+            <li><a href="https://www.datacamp.com/completed/statement-of-accomplishment/course/17b7f491137951725fcffb2d4120d53db20e9bc2" target="_blank" rel="noopener noreferrer"><span>Introduction to Python</span><span class="mono dim">DataCamp · Aug 2022 ↗</span></a></li>
           </ul>
         </div>
 
-        <!-- Full Stack Engineer -->
-        <div class="exp-card reveal">
-          <div class="exp-header">
-            <div class="exp-meta">
-              <h3 class="exp-role">Full Stack Engineer</h3>
-              <a href="https://www.qlu.ai/" target="_blank" rel="noopener noreferrer" class="exp-company">@ QLU.ai <span class="exp-location">Islamabad, Pakistan</span></a>
-            </div>
-            <span class="exp-date mono">Aug 2024 — May 2025</span>
+        <!-- GitHub activity -->
+        <div class="gh reveal" id="activity">
+          <div class="gh-head">
+            <h3>GitHub activity <a href="https://github.com/Ahmed-1282" target="_blank" rel="noopener noreferrer" class="mono">@Ahmed-1282 ↗</a></h3>
+            <p class="gh-total"><strong id="gh-total">...</strong> <span class="mono dim" id="gh-total-label">contributions</span></p>
           </div>
-          <ul class="exp-details">
-            <li>Built production features with NestJS, React, React Query, Postgres, and Twilio</li>
-            <li>Designed communication systems — incoming/outgoing calls and messaging via Twilio API</li>
-            <li>Optimized API performance to handle 80,000+ data items in a single call</li>
-            <li>Developed real-time chat application using WebSockets and the PERN stack</li>
-          </ul>
-        </div>
-
-        <!-- Fellowship Associate -->
-        <div class="exp-card reveal">
-          <div class="exp-header">
-            <div class="exp-meta">
-              <h3 class="exp-role">Fellowship Associate — Backend</h3>
-              <a href="https://www.fasset.com/" target="_blank" rel="noopener noreferrer" class="exp-company">@ Fasset <span class="exp-location">Islamabad, Pakistan</span></a>
-            </div>
-            <span class="exp-date mono">Jun 2024 — Aug 2024</span>
-          </div>
-          <ul class="exp-details">
-            <li>Built a Flexible Transaction Fee System with JWT auth, Redis caching, and Sequelize ORM</li>
-            <li>Gained expertise in MVC backend architecture</li>
-            <li>Collaborated with Fasset's national and international teams</li>
-          </ul>
-        </div>
-
-        <!-- Teaching Assistant -->
-        <div class="exp-card reveal">
-          <div class="exp-header">
-            <div class="exp-meta">
-              <h3 class="exp-role">Teaching Assistant</h3>
-              <a href="https://isb.nu.edu.pk/" target="_blank" rel="noopener noreferrer" class="exp-company">@ FAST-NUCES <span class="exp-location">Islamabad, Pakistan</span></a>
-            </div>
-            <span class="exp-date mono">Feb 2024 — Jun 2024</span>
-          </div>
-          <ul class="exp-details">
-            <li>Conducted interactive demo sessions for CS4032: Web Programming</li>
-            <li>Assisted students with lab exercises, project development, and grading</li>
-          </ul>
-        </div>
-
-        <!-- Backend Intern -->
-        <div class="exp-card reveal">
-          <div class="exp-header">
-            <div class="exp-meta">
-              <h3 class="exp-role">Backend Development Intern</h3>
-              <a href="https://www.mrs-technologies.com/en-pk/" target="_blank" rel="noopener noreferrer" class="exp-company">@ MRS Technologies <span class="exp-location">Islamabad, Pakistan</span></a>
-            </div>
-            <span class="exp-date mono">Jul 2023 — Aug 2023</span>
-          </div>
-          <ul class="exp-details">
-            <li>Built IoT-based microgreens plant system — AWS Amplify, DynamoDB, GraphQL, Lambda</li>
-            <li>Selected as top 15 interns from 13,000 candidates</li>
-          </ul>
-        </div>
-
-        <!-- Web Dev Intern -->
-        <div class="exp-card reveal">
-          <div class="exp-header">
-            <div class="exp-meta">
-              <h3 class="exp-role">Web Development Intern</h3>
-              <a href="https://musketeerstech.com/" target="_blank" rel="noopener noreferrer" class="exp-company">@ Musketeers Tech <span class="exp-location">Lahore, Pakistan</span></a>
-            </div>
-            <span class="exp-date mono">Aug 2022 — Sep 2022</span>
-          </div>
-          <ul class="exp-details">
-            <li>Developed Pet Store Management System using MERN stack</li>
-            <li>Worked with Swagger API, Docker, and Git/GitHub</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects -->
-  <section id="projects" class="section">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-label mono">03. Projects</span>
-        <h2 class="section-title">What I've Built</h2>
-      </div>
-
-      <div class="projects-grid">
-
-        <div class="project-card reveal">
-          <div class="project-card-inner">
-            <div class="project-top">
-              <i class="fas fa-folder-open project-icon"></i>
-              <div class="project-links">
-                <a href="https://www.skyewaze.com/" target="_blank" rel="noopener noreferrer" aria-label="Live"><i class="fas fa-external-link-alt"></i></a>
-              </div>
-            </div>
-            <h3 class="project-title">Skyewaze</h3>
-            <p class="project-subtitle">Business Profitability Analytics Platform</p>
-            <p class="project-description">
-              Designed and built the website for Skyewaze, a financial intelligence platform giving owners
-              real-time visibility into job-level profitability — surfacing rolling 13-week cash flow forecasting,
-              automated WIP reporting, revenue-leakage detection, and AR aging alerts.
-            </p>
-            <div class="project-tech">
-              <span>Node.js</span><span>TypeScript</span><span>React</span><span>PostgreSQL</span><span>Data Analytics</span><span>BI</span>
+          <div class="gh-tabs" id="gh-year-tabs" role="tablist" aria-label="Year"></div>
+          <div class="gh-scroll">
+            <div class="gh-chart">
+              <div class="gh-months mono" id="gh-months"></div>
+              <div class="gh-grid" id="gh-grid" aria-label="GitHub contributions calendar"></div>
+              <div class="gh-tip mono" id="gh-tooltip" role="tooltip"></div>
             </div>
           </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-card-inner">
-            <div class="project-top">
-              <i class="fas fa-folder-open project-icon"></i>
-              <div class="project-links">
-                <a href="https://stratoflow.io/" target="_blank" rel="noopener noreferrer" aria-label="Live"><i class="fas fa-external-link-alt"></i></a>
-              </div>
-            </div>
-            <h3 class="project-title">Stratoflow</h3>
-            <p class="project-subtitle">My Engineering Studio — Backend, AI & Data</p>
-            <p class="project-description">
-              My own engineering studio, shipping production-grade backend systems, AI pipelines, and data platforms
-              for technical founders. I built the studio and its site, and deliver scalable APIs, LLM-powered automation,
-              and analytics on a pragmatic TypeScript/Node, Next.js, and PostgreSQL (PostGIS, pgvector) stack on AWS.
-            </p>
-            <div class="project-tech">
-              <span>TypeScript</span><span>Node.js</span><span>Next.js</span><span>PostgreSQL</span><span>pgvector</span><span>AWS</span><span>LLMs</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card reveal" data-images='["./Project/Centralized-auth/1.jpg","./Project/Centralized-auth/2.png","./Project/Centralized-auth/3.png","./Project/Centralized-auth/4.png","./Project/Centralized-auth/5.png"]'>
-
-          <div class="project-card-inner">
-            <div class="project-top">
-              <i class="fas fa-folder-open project-icon"></i>
-              <div class="project-links">
-                <a href="https://github.com/Ahmed-1282/centralized-auth" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-              </div>
-            </div>
-            <h3 class="project-title">Centralized Auth</h3>
-            <p class="project-subtitle">Multi-Tenant Authentication & Authorization Platform</p>
-            <p class="project-description">
-              JWT auth with token rotation, dashboard-scoped RBAC, multi-tenant partner isolation,
-              API key management, rate limiting, caching, request correlation tracing, and 65 automated E2E tests.
-            </p>
-            <div class="project-tech">
-              <span>NestJS</span><span>TypeORM</span><span>PostgreSQL</span><span>JWT</span><span>Redis</span><span>Docker</span><span>Jest</span>
-            </div>
-            <button class="btn-view-gallery"><i class="fas fa-images"></i> View Gallery</button>
-          </div>
-        </div>
-
-        <div class="project-card reveal" data-images='["./Project/n8n/1.jpg","./Project/n8n/2.jpg","./Project/n8n/3.jpg"]'>
-
-          <div class="project-card-inner">
-            <div class="project-top">
-              <i class="fas fa-folder-open project-icon"></i>
-              <div class="project-links">
-                <a href="https://github.com/Ahmed-1282/n8n-finance-ai" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-              </div>
-            </div>
-            <h3 class="project-title">AI Financial Analyst</h3>
-            <p class="project-subtitle">Serverless Market Intelligence Pipeline</p>
-            <p class="project-description">
-              Automated daily financial analyst using self-hosted n8n via Docker. Extracts and formats
-              global RSS feeds from Yahoo Finance, synthesizes top macroeconomic trends via Google Gemini,
-              and pushes AI-generated market summaries to a private Discord channel on schedule.
-            </p>
-            <div class="project-tech">
-              <span>n8n</span><span>Docker</span><span>JavaScript</span><span>Gemini</span><span>API Integration</span><span>Prompt Engineering</span>
-            </div>
-            <button class="btn-view-gallery"><i class="fas fa-images"></i> View Gallery</button>
-          </div>
-        </div>
-
-        <div class="project-card reveal" data-images='["./Project/mari/1.png","./Project/mari/2.png","./Project/mari/3.png"]'>
-
-          <div class="project-card-inner">
-            <div class="project-top">
-              <i class="fas fa-folder-open project-icon"></i>
-              <div class="project-links">
-                <a href="https://mari-gis.bkk.ag" target="_blank" rel="noopener noreferrer" aria-label="Live"><i class="fas fa-external-link-alt"></i></a>
-              </div>
-            </div>
-            <h3 class="project-title">Crop Monitoring GIS</h3>
-            <p class="project-subtitle">GIS-Powered AgriTech Platform</p>
-            <p class="project-description">
-              Multi-service backend integrating GeoServer, NDVI satellite imagery, and real-time weather APIs
-              for precision agriculture. Features JWT auth with token rotation, 3,000+ farmer records with
-              pagination, and an interactive dashboard with WMS/WFS map layers and farm health scoring.
-            </p>
-            <div class="project-tech">
-              <span>Node.js</span><span>React</span><span>PostgreSQL</span><span>PostGIS</span><span>GeoServer</span><span>JWT</span><span>REST APIs</span>
-            </div>
-            <button class="btn-view-gallery"><i class="fas fa-images"></i> View Gallery</button>
-          </div>
-        </div>
-
-        <div class="project-card reveal" data-images='["./Project/sugarmill/1.png","./Project/sugarmill/2.png","./Project/sugarmill/3.png","./Project/sugarmill/4.png","./Project/sugarmill/5.png","./Project/sugarmill/6.png"]'>
-
-          <div class="project-card-inner">
-            <div class="project-top">
-              <i class="fas fa-folder-open project-icon"></i>
-              <div class="project-links">
-                <a href="https://scm-gis.bkk.ag" target="_blank" rel="noopener noreferrer" aria-label="Live"><i class="fas fa-external-link-alt"></i></a>
-              </div>
-            </div>
-            <h3 class="project-title">Sugar Mill GIS</h3>
-            <p class="project-subtitle">GIS-Powered Mill Management Platform</p>
-            <p class="project-description">
-              Multi-service geospatial platform (mill backend + field survey service) with PostGIS spatial
-              queries for boundary analysis, overlap detection, and harvest tracking. Serves 60K+ crop samples
-              with disease/pest classification, RBAC with multi-tenant mill isolation, S3-backed survey image
-              uploads with EXIF geotagging, Excel/PDF reporting, and interactive WMS dashboards with
-              circle-wise analytics.
-            </p>
-            <div class="project-tech">
-              <span>NestJS</span><span>TypeORM</span><span>Next.js</span><span>PostgreSQL</span><span>PostGIS</span><span>GeoServer</span><span>JWT</span><span>AWS S3</span>
-            </div>
-            <button class="btn-view-gallery"><i class="fas fa-images"></i> View Gallery</button>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-card-inner">
-            <div class="project-top">
-              <i class="fas fa-folder-open project-icon"></i>
-              <div class="project-links">
-                <a href="https://re-monitoring-gis.bkk.ag/" target="_blank" rel="noopener noreferrer" aria-label="Live"><i class="fas fa-external-link-alt"></i></a>
-              </div>
-            </div>
-            <h3 class="project-title">Remote Crop Monitoring</h3>
-            <p class="project-subtitle">GIS-Powered Remote Sensing Dashboard</p>
-            <p class="project-description">
-              NestJS backend integrating GeoServer, NDVI satellite imagery, and real-time weather APIs
-              for precision agriculture, with automated E2E tests covering the API pipeline. Features JWT
-              auth, 3,000+ farmer records with pagination, and an interactive Next.js dashboard with
-              WMS/WFS map layers and farm health scoring.
-            </p>
-            <div class="project-tech">
-              <span>NestJS</span><span>TypeORM</span><span>Next.js</span><span>PostgreSQL</span><span>PostGIS</span><span>GeoServer</span><span>JWT</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card reveal" data-images='["./Project/Transparent/1.jpeg","./Project/Transparent/2.png"]'>
-
-          <div class="project-card-inner">
-            <div class="project-top">
-              <i class="fas fa-folder-open project-icon"></i>
-              <div class="project-links">
-                <a href="https://github.com/Ahmed-1282/TranspaRent" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-              </div>
-            </div>
-            <h3 class="project-title">TranspaRent</h3>
-            <p class="project-subtitle">Blockchain-Powered Rental Management</p>
-            <p class="project-description">
-              Rental property management integrating blockchain for transparent contract management
-              and AI for intelligent insights. Enhances security and trust in rental transactions.
-            </p>
-            <div class="project-tech">
-              <span>React</span><span>Node.js</span><span>Web3</span><span>Solidity</span><span>Flask</span><span>MongoDB</span><span>AWS</span>
-            </div>
-            <button class="btn-view-gallery"><i class="fas fa-images"></i> View Gallery</button>
-          </div>
-        </div>
-
-        <div class="project-card reveal" data-images='["./Project/Dialer/1.png","./Project/Dialer/2.png","./Project/Dialer/3.png","./Project/Dialer/4.png","./Project/Dialer/5.png","./Project/Dialer/6.png"]'>
-
-          <div class="project-card-inner">
-            <div class="project-top">
-              <i class="fas fa-folder-open project-icon"></i>
-              <div class="project-links">
-                <a href="https://www.qlu.ai/dialer" target="_blank" rel="noopener noreferrer" aria-label="Live"><i class="fas fa-external-link-alt"></i></a>
-              </div>
-            </div>
-            <h3 class="project-title">Dialer</h3>
-            <p class="project-subtitle">VoIP Communication Platform</p>
-            <p class="project-description">
-              Comprehensive communication platform enabling voice calls, instant messaging, and
-              voicemail management with automated contact sync and real-time analytics.
-            </p>
-            <div class="project-tech">
-              <span>React</span><span>NestJS</span><span>Twilio</span><span>WebSockets</span><span>PostgreSQL</span>
-            </div>
-            <button class="btn-view-gallery"><i class="fas fa-images"></i> View Gallery</button>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-card-inner">
-            <div class="project-top">
-              <i class="fas fa-folder-open project-icon"></i>
-              <div class="project-links">
-                <a href="https://github.com/Ahmed-1282/chat-app" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-              </div>
-            </div>
-            <h3 class="project-title">Real-Time Chat</h3>
-            <p class="project-subtitle">Live Communication Hub</p>
-            <p class="project-description">
-              Real-time communication with instantaneous message updates, multi-user group channels,
-              and responsive interfaces that keep conversations flowing.
-            </p>
-            <div class="project-tech">
-              <span>React</span><span>Node.js</span><span>PostgreSQL</span><span>Socket.io</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-card-inner">
-            <div class="project-top">
-              <i class="fas fa-folder-open project-icon"></i>
-              <div class="project-links">
-                <a href="https://m-greens.webflow.io/" target="_blank" rel="noopener noreferrer" aria-label="Live"><i class="fas fa-external-link-alt"></i></a>
-              </div>
-            </div>
-            <h3 class="project-title">mGreens</h3>
-            <p class="project-subtitle">IoT-Powered Plant Intelligence</p>
-            <p class="project-description">
-              Intelligent agriculture platform monitoring plant health through IoT sensors, delivering
-              real-time alerts on soil moisture, temperature, and growth conditions.
-            </p>
-            <div class="project-tech">
-              <span>AWS IoT</span><span>Lambda</span><span>DynamoDB</span><span>React</span><span>ESP32</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-card-inner">
-            <div class="project-top">
-              <i class="fas fa-folder-open project-icon"></i>
-              <div class="project-links">
-                <a href="https://github.com/Ahmed-1282/Decentralized-Cafeteria-Shopping-System" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-              </div>
-            </div>
-            <h3 class="project-title">DeCafe</h3>
-            <p class="project-subtitle">Decentralized Cafeteria System</p>
-            <p class="project-description">
-              Decentralized cafeteria ecosystem with transparent meal ordering, tokenized payments,
-              and intelligent loyalty rewards on an immutable blockchain network.
-            </p>
-            <div class="project-tech">
-              <span>React</span><span>Web3</span><span>Solidity</span><span>Truffle</span><span>ERC20</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-card-inner">
-            <div class="project-top">
-              <i class="fas fa-folder-open project-icon"></i>
-              <div class="project-links">
-                <a href="https://github.com/Ahmed-1282/Doctor-Appointment-System" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-              </div>
-            </div>
-            <h3 class="project-title">Doctor Appointments</h3>
-            <p class="project-subtitle">Microservices Architecture</p>
-            <p class="project-description">
-              Scalable web app using microservices architecture with containerization, CI/CD,
-              and cross-service communication for viewing doctors and appointments.
-            </p>
-            <div class="project-tech">
-              <span>Node.js</span><span>Flask</span><span>Docker</span><span>Kubernetes</span><span>GitHub Actions</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-card-inner">
-            <div class="project-top">
-              <i class="fas fa-folder-open project-icon"></i>
-              <div class="project-links">
-                <a href="https://github.com/Ahmed-1282/Pet-Store-Management-System" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-              </div>
-            </div>
-            <h3 class="project-title">Pet Store</h3>
-            <p class="project-subtitle">Management System</p>
-            <p class="project-description">
-              Full-stack MERN app for pet store operations — inventory tracking, order processing,
-              customer management. Containerized with Docker for seamless deployment.
-            </p>
-            <div class="project-tech">
-              <span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Docker</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card reveal" data-pdf="./Project/flexible-transaction-system/Flexible-Transaction-Fee-System.pdf">
-          <div class="project-card-inner">
-            <div class="project-top">
-              <i class="fas fa-folder-open project-icon"></i>
-              <div class="project-links">
-                <a href="https://github.com/Ahmed-1282/Flexible-Transaction-Fee-System" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-              </div>
-            </div>
-            <h3 class="project-title">Fee System</h3>
-            <p class="project-subtitle">Flexible Transaction Fees</p>
-            <p class="project-description">
-              Configurable fee management enabling adaptive pricing structures across jurisdictions,
-              user segments, and promotional campaigns with audit compliance.
-            </p>
-            <div class="project-tech">
-              <span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>JWT</span><span>MVC</span>
-            </div>
-            <a href="./Project/flexible-transaction-system/Flexible-Transaction-Fee-System.pdf" target="_blank" rel="noopener noreferrer" class="btn-view-gallery"><i class="fas fa-file-pdf"></i> View Documentation</a>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-card-inner">
-            <div class="project-top">
-              <i class="fas fa-folder-open project-icon"></i>
-              <div class="project-links">
-                <a href="https://github.com/Ahmed-1282/Transport-and-Tourism-MERN-app" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-              </div>
-            </div>
-            <h3 class="project-title">Travel Platform</h3>
-            <p class="project-subtitle">Transport & Tourism App</p>
-            <p class="project-description">
-              Integrated travel platform with real-time schedule updates, crowd-sourced tourist insights,
-              and multimodal trip planning — bridging logistics and discovery.
-            </p>
-            <div class="project-tech">
-              <span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Stripe</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Skills -->
-  <section id="skills" class="section section-alt">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-label mono">04. Skills</span>
-        <h2 class="section-title">Technologies I Work With</h2>
-      </div>
-
-      <div class="skills-content reveal">
-        <div class="skill-category">
-          <h3 class="skill-category-title">Languages</h3>
-          <div class="skill-tags">
-            <span class="skill-tag"><i class="devicon-javascript-plain"></i> JavaScript</span>
-            <span class="skill-tag"><i class="devicon-typescript-plain"></i> TypeScript</span>
-            <span class="skill-tag"><i class="devicon-python-plain"></i> Python</span>
-            <span class="skill-tag"><i class="devicon-html5-plain"></i> HTML/CSS</span>
-          </div>
-        </div>
-
-        <div class="skill-category">
-          <h3 class="skill-category-title">Backend</h3>
-          <div class="skill-tags">
-            <span class="skill-tag"><i class="devicon-nodejs-plain"></i> Node.js</span>
-            <span class="skill-tag"><i class="devicon-nestjs-original"></i> NestJS</span>
-            <span class="skill-tag"><i class="devicon-express-original"></i> Express.js</span>
-            <span class="skill-tag"><i class="fas fa-plug"></i> REST APIs</span>
-            <span class="skill-tag"><i class="devicon-graphql-plain"></i> GraphQL</span>
-          </div>
-        </div>
-
-        <div class="skill-category">
-          <h3 class="skill-category-title">Frontend</h3>
-          <div class="skill-tags">
-            <span class="skill-tag"><i class="devicon-react-original"></i> React</span>
-            <span class="skill-tag"><i class="devicon-nextjs-plain"></i> Next.js</span>
-            <span class="skill-tag"><i class="devicon-reactrouter-plain"></i> React Query</span>
-            <span class="skill-tag"><i class="devicon-socketio-original"></i> WebSockets</span>
-          </div>
-        </div>
-
-        <div class="skill-category">
-          <h3 class="skill-category-title">Databases</h3>
-          <div class="skill-tags">
-            <span class="skill-tag"><i class="devicon-postgresql-plain"></i> PostgreSQL</span>
-            <span class="skill-tag"><i class="devicon-mongodb-plain"></i> MongoDB</span>
-            <span class="skill-tag"><i class="devicon-redis-plain"></i> Redis</span>
-            <span class="skill-tag"><i class="devicon-dynamodb-plain"></i> DynamoDB</span>
-            <span class="skill-tag"><i class="fas fa-globe-americas"></i> PostGIS</span>
-          </div>
-        </div>
-
-        <div class="skill-category">
-          <h3 class="skill-category-title">DevOps & Cloud</h3>
-          <div class="skill-tags">
-            <span class="skill-tag"><i class="devicon-docker-plain"></i> Docker</span>
-            <span class="skill-tag"><i class="devicon-amazonwebservices-plain-wordmark"></i> AWS</span>
-            <span class="skill-tag"><i class="devicon-kubernetes-plain"></i> Kubernetes</span>
-            <span class="skill-tag"><i class="devicon-githubactions-plain"></i> GitHub Actions</span>
-            <span class="skill-tag"><i class="fas fa-infinity"></i> CI/CD</span>
-            <span class="skill-tag"><i class="devicon-terraform-plain"></i> Terraform</span>
-          </div>
-        </div>
-
-        <div class="skill-category">
-          <h3 class="skill-category-title">Other</h3>
-          <div class="skill-tags">
-            <span class="skill-tag"><i class="devicon-solidity-plain"></i> Web3 / Solidity</span>
-            <span class="skill-tag"><i class="fas fa-phone-alt"></i> Twilio</span>
-            <span class="skill-tag"><i class="devicon-swagger-plain"></i> Swagger</span>
-            <span class="skill-tag"><i class="devicon-socketio-original"></i> Socket.io</span>
-            <span class="skill-tag"><i class="devicon-git-plain"></i> Git</span>
-            <span class="skill-tag"><i class="fas fa-project-diagram"></i> n8n</span>
+          <div class="gh-scale mono dim">
+            Less
+            <span class="gh-cell" data-level="0"></span><span class="gh-cell" data-level="1"></span><span class="gh-cell" data-level="2"></span><span class="gh-cell" data-level="3"></span><span class="gh-cell" data-level="4"></span>
+            More
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Certifications -->
-  <section id="certifications" class="section">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-label mono">05. Certifications</span>
-        <h2 class="section-title">Credentials</h2>
-      </div>
-
-      <div class="certs-grid">
-        <div class="cert-card reveal">
-          <div class="cert-badge">
-            <img src="images/anthropic-claude-code.png" alt="Anthropic Claude Code in Action" />
-          </div>
-          <div class="cert-info">
-            <h3>Claude Code in Action</h3>
-            <p class="cert-desc">Agentic coding workflows with Claude Code</p>
-            <p class="cert-meta mono">Anthropic &middot; August 2026</p>
-            <a href="https://verify.skilljar.com/c/umzbf3frypq4"
-              target="_blank" rel="noopener noreferrer" class="cert-link">
-              View Credential <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-        </div>
-
-        <div class="cert-card reveal">
-          <div class="cert-badge">
-            <img src="images/anthropic-ai-fluency.png" alt="Anthropic AI Fluency Framework and Foundations" />
-          </div>
-          <div class="cert-info">
-            <h3>AI Fluency: Framework &amp; Foundations</h3>
-            <p class="cert-desc">Effective, responsible collaboration with AI systems</p>
-            <p class="cert-meta mono">Anthropic &middot; August 2026</p>
-            <a href="https://verify.skilljar.com/c/y2uzin68e4y2"
-              target="_blank" rel="noopener noreferrer" class="cert-link">
-              View Credential <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-        </div>
-        <div class="cert-card reveal">
-          <div class="cert-badge">
-            <img src="images/aws-serverless.png" alt="AWS Serverless Knowledge Badge" />
-          </div>
-          <div class="cert-info">
-            <h3>Serverless Knowledge Badge Assessment</h3>
-            <p class="cert-desc">Serverless architecture fundamentals on AWS</p>
-            <p class="cert-meta mono">Amazon Web Services &middot; August 2026</p>
-            <a href="https://www.credly.com/badges/13d47a3e-cd34-48f0-ba44-1b7115d5c465/linked_in?t=tjao0r"
-              target="_blank" rel="noopener noreferrer" class="cert-link">
-              View Credential <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-        </div>
-
-        <div class="cert-card reveal">
-          <div class="cert-badge">
-            <img src="images/aws-Introduction to Generative AI.png" alt="AWS Introduction to Generative AI" />
-          </div>
-          <div class="cert-info">
-            <h3>Introduction to Generative AI - Art of the Possible</h3>
-            <p class="cert-desc">Generative AI concepts and applications</p>
-            <p class="cert-meta mono">Amazon Web Services &middot; July 2026</p>
-          </div>
-        </div>
-
-        <div class="cert-card reveal">
-          <div class="cert-badge">
-            <img src="images/aws.png" alt="AWS Academy Graduate" />
-          </div>
-          <div class="cert-info">
-            <h3>AWS Academy Graduate</h3>
-            <p class="cert-desc">Microservices and CI/CD Pipeline Builders</p>
-            <p class="cert-meta mono">Amazon Web Services &middot; April 2024</p>
-            <a href="https://www.credly.com/badges/dddaecf3-8315-4be4-b875-5ed9aa1d952a/linked_in_profile"
-              target="_blank" rel="noopener noreferrer" class="cert-link">
-              View Credential <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-        </div>
-
-        <div class="cert-card reveal">
-          <div class="cert-badge">
-            <img src="images/remote-sensing-certificate.png" alt="NASA Certification" />
-          </div>
-          <div class="cert-info">
-            <h3>Fundamentals of Remote Sensing</h3>
-            <p class="cert-desc">Space-based Earth observation techniques</p>
-            <p class="cert-meta mono">NASA &middot; June 2025</p>
-          </div>
-        </div>
-
-        <div class="cert-card reveal">
-          <div class="cert-badge">
-            <img src="images/freecodecamp_backend.png" alt="freeCodeCamp Backend" />
-          </div>
-          <div class="cert-info">
-            <h3>Back End Development and APIs</h3>
-            <p class="cert-desc">Server-side development fundamentals</p>
-            <p class="cert-meta mono">freeCodeCamp &middot; June 2023</p>
-            <a href="https://www.freecodecamp.org/certification/fccd082daae-36f2-44d7-9bb0-99c500b1198b/back-end-development-and-apis"
-              target="_blank" rel="noopener noreferrer" class="cert-link">
-              View Credential <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-        </div>
-
-        <div class="cert-card reveal">
-          <div class="cert-badge">
-            <img src="images/freecodecamp_javascript.png" alt="freeCodeCamp JavaScript" />
-          </div>
-          <div class="cert-info">
-            <h3>JavaScript Algorithms & Data Structures</h3>
-            <p class="cert-desc">Core algorithms and problem solving</p>
-            <p class="cert-meta mono">freeCodeCamp &middot; Aug 2022</p>
-            <a href="https://www.freecodecamp.org/certification/fccd082daae-36f2-44d7-9bb0-99c500b1198b/javascript-algorithms-and-data-structures"
-              target="_blank" rel="noopener noreferrer" class="cert-link">
-              View Credential <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-        </div>
-
-        <div class="cert-card reveal">
-          <div class="cert-badge">
-            <img src="images/datacamp.png" alt="DataCamp Python" />
-          </div>
-          <div class="cert-info">
-            <h3>Introduction to Python</h3>
-            <p class="cert-desc">Python programming fundamentals</p>
-            <p class="cert-meta mono">DataCamp &middot; Aug 2022</p>
-            <a href="https://www.datacamp.com/completed/statement-of-accomplishment/course/17b7f491137951725fcffb2d4120d53db20e9bc2"
-              target="_blank" rel="noopener noreferrer" class="cert-link">
-              View Credential <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Blogs -->
-  <section id="blogs" class="section section-alt">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-label mono">06. Case Studies</span>
-        <h2 class="section-title">Engineering Deep Dives</h2>
-      </div>
-
-      <div class="blog-grid reveal">
-        <a href="https://medium.com/@ahmedbaig137/how-we-re-architected-a-live-system-without-ever-taking-it-offline-1d985fa449f7"
-           target="_blank" rel="noopener noreferrer" class="blog-tile">
-          <div class="blog-tile-head">
-            <span class="blog-tag mono"><i class="fas fa-flask"></i> Case Study</span>
-            <span class="blog-meta mono"><i class="far fa-clock"></i> 6 min read</span>
-          </div>
-          <h3 class="blog-tile-title">How We Re-Architected a Live System Without Ever Taking It Offline</h3>
-          <p class="blog-tile-excerpt">
-            Migrating a production system serving real users daily — with no maintenance window. Running
-            old and new architectures in parallel for a gradual, reversible cutover, shifting from mutable
-            state to an append-only event log, and reconciling old and new data row-by-row so the cutover
-            became the most boring step in the entire effort.
-          </p>
-          <div class="blog-tile-tags">
-            <span>System Design</span><span>Zero-Downtime Migration</span><span>Event Sourcing</span><span>Data Reconciliation</span><span>Architecture</span>
-          </div>
-          <div class="blog-tile-footer">
-            <span class="mono"><i class="fab fa-medium"></i> Read on Medium</span>
-            <i class="fas fa-arrow-right"></i>
-          </div>
-        </a>
-        <a href="https://medium.com/@ahmedbaig137/most-backend-teams-adding-ai-to-their-stack-make-the-same-architectural-mistake-on-day-one-44b1fa81c34e"
-           target="_blank" rel="noopener noreferrer" class="blog-tile">
-          <div class="blog-tile-head">
-            <span class="blog-tag mono"><i class="fas fa-flask"></i> Case Study</span>
-            <span class="blog-meta mono"><i class="far fa-clock"></i> 4 min read</span>
-          </div>
-          <h3 class="blog-tile-title">Building a Hybrid Search Engine with PostgreSQL and pgvector</h3>
-          <p class="blog-tile-excerpt">
-            Why dual-database AI stacks break under hybrid queries, and how storing embeddings directly
-            in Postgres with pgvector gives you ACID-safe semantic search in a single SQL statement.
-          </p>
-          <div class="blog-tile-tags">
-            <span>PostgreSQL</span><span>pgvector</span><span>HNSW</span><span>System Design</span><span>AI</span>
-          </div>
-          <div class="blog-tile-footer">
-            <span class="mono"><i class="fab fa-medium"></i> Read on Medium</span>
-            <i class="fas fa-arrow-right"></i>
-          </div>
-        </a>
-        <a href="https://medium.com/@ahmedbaig137/why-n8n-is-the-fastest-way-to-ship-an-ai-automation-367e44a3086d"
-           target="_blank" rel="noopener noreferrer" class="blog-tile">
-          <div class="blog-tile-head">
-            <span class="blog-tag mono"><i class="fas fa-flask"></i> Case Study</span>
-            <span class="blog-meta mono"><i class="far fa-clock"></i> 4 min read</span>
-          </div>
-          <h3 class="blog-tile-title">Why n8n Is the Fastest Way to Ship an AI Automation</h3>
-          <p class="blog-tile-excerpt">
-            Walking through a self-hosted n8n + Gemini + Discord pipeline that delivers a daily
-            financial briefing, and why visual workflows beat hand-rolled scripts for most AI side-projects.
-          </p>
-          <div class="blog-tile-tags">
-            <span>n8n</span><span>Docker</span><span>Gemini</span><span>Automation</span><span>Self-Hosted</span>
-          </div>
-          <div class="blog-tile-footer">
-            <span class="mono"><i class="fab fa-medium"></i> Read on Medium</span>
-            <i class="fas fa-arrow-right"></i>
-          </div>
-        </a>
-        <a href="https://medium.com/@ahmedbaig137/when-just-use-auth0-stops-being-the-right-answer-building-a-custom-rbac-pbac-module-for-a-6d3d7529978b"
-           target="_blank" rel="noopener noreferrer" class="blog-tile">
-          <div class="blog-tile-head">
-            <span class="blog-tag mono"><i class="fas fa-flask"></i> Case Study</span>
-            <span class="blog-meta mono"><i class="far fa-clock"></i> 7 min read</span>
-          </div>
-          <h3 class="blog-tile-title">When "Just Use Auth0" Stops Being the Right Answer: Building a Custom RBAC + PBAC Module for a Multi-Tenant Platform</h3>
-          <p class="blog-tile-excerpt">
-            Why managed auth stopped fitting a multi-tenant platform's granularity requirements, and how
-            a custom NestJS module with a JWT → Roles → Permissions guard chain, rotating refresh tokens,
-            and partner-level feature toggles replaced it end to end.
-          </p>
-          <div class="blog-tile-tags">
-            <span>NestJS</span><span>Backend Engineering</span><span>System Design</span><span>PostgreSQL</span><span>Authentication</span>
-          </div>
-          <div class="blog-tile-footer">
-            <span class="mono"><i class="fab fa-medium"></i> Read on Medium</span>
-            <i class="fas fa-arrow-right"></i>
-          </div>
-        </a>
-        <a href="https://medium.com/@ahmedbaig137/from-40-minutes-to-3-minutes-replacing-materialized-views-with-a-sync-table-architecture-96ffbbac1d32"
-           target="_blank" rel="noopener noreferrer" class="blog-tile">
-          <div class="blog-tile-head">
-            <span class="blog-tag mono"><i class="fas fa-flask"></i> Case Study</span>
-            <span class="blog-meta mono"><i class="far fa-clock"></i> 5 min read</span>
-          </div>
-          <h3 class="blog-tile-title">From 40 Minutes to 3 Minutes: Replacing Materialized Views with a Sync Table Architecture</h3>
-          <p class="blog-tile-excerpt">
-            How a full Materialized View refresh was causing 40 minutes of operational downtime on
-            500k+ records, and why an incremental sync table architecture brought it down to 3 minutes
-            with zero downtime.
-          </p>
-          <div class="blog-tile-tags">
-            <span>PostgreSQL</span><span>Database Optimization</span><span>System Design</span><span>Data Engineering</span><span>ETL</span>
-          </div>
-          <div class="blog-tile-footer">
-            <span class="mono"><i class="fab fa-medium"></i> Read on Medium</span>
-            <i class="fas fa-arrow-right"></i>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- GitHub Activity -->
-  <section id="activity" class="section">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-label mono">07. GitHub Activity</span>
-        <h2 class="section-title">Contribution History</h2>
-      </div>
-
-      <div class="activity-card reveal">
-        <div class="activity-header">
-          <div class="activity-title">
-            <i class="fab fa-github"></i>
-            <span>@Ahmed-1282</span>
-          </div>
-          <div class="activity-stats">
-            <div class="activity-stat">
-              <span class="activity-stat-value" id="gh-total">—</span>
-              <span class="activity-stat-label mono" id="gh-total-label">contributions</span>
-            </div>
-            <div class="activity-stat">
-              <span class="activity-stat-value" id="gh-years">—</span>
-              <span class="activity-stat-label mono">years on GitHub</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="activity-years-tabs" id="gh-year-tabs" role="tablist"></div>
-
-        <div class="activity-chart-wrap">
-          <div class="activity-months" id="gh-months"></div>
-          <div class="activity-grid-container">
-            <div class="activity-weekdays">
-              <span></span><span>Mon</span><span></span><span>Wed</span><span></span><span>Fri</span><span></span>
-            </div>
-            <div class="activity-grid" id="gh-grid" aria-label="GitHub contributions"></div>
-          </div>
-          <div class="activity-tooltip" id="gh-tooltip" role="tooltip"></div>
-        </div>
-
-        <div class="activity-legend">
-          <a href="https://github.com/Ahmed-1282" target="_blank" rel="noopener noreferrer" class="activity-profile-link mono">
-            View on GitHub <i class="fas fa-arrow-right"></i>
-          </a>
-          <div class="activity-scale">
-            <span class="mono">Less</span>
-            <span class="activity-cell" data-level="0"></span>
-            <span class="activity-cell" data-level="1"></span>
-            <span class="activity-cell" data-level="2"></span>
-            <span class="activity-cell" data-level="3"></span>
-            <span class="activity-cell" data-level="4"></span>
-            <span class="mono">More</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section id="contact" class="section section-alt">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-label mono">08. Contact</span>
-        <h2 class="section-title">Get In Touch</h2>
-      </div>
-      <div class="contact-content reveal">
-        <p class="contact-text">
-          I'm currently open to new opportunities. Whether you have a question
-          or just want to say hi — my inbox is always open.
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="wrap">
+        <p class="eyebrow mono reveal">Contact</p>
+        <h2 class="contact-title reveal">Have a product that needs to be <em>built properly</em>, end to end?</h2>
+        <p class="contact-sub reveal">
+          I'm open to software engineering roles, backend or full stack. Email is the quickest way to reach me.
         </p>
-        <div class="contact-methods">
-          <a href="mailto:ahmedbaig137@gmail.com" class="contact-method">
-            <i class="far fa-envelope"></i>
-            <span>ahmedbaig137@gmail.com</span>
-          </a>
-          <a href="tel:+923345220789" class="contact-method">
-            <i class="fas fa-phone-alt"></i>
-            <span>+92 334 5220789</span>
-          </a>
-          <a href="https://linkedin.com/in/ahmedbaig1282" target="_blank" rel="noopener noreferrer" class="contact-method">
-            <i class="fab fa-linkedin"></i>
-            <span>linkedin.com/in/ahmedbaig1282</span>
-          </a>
-          <a href="https://github.com/Ahmed-1282" target="_blank" rel="noopener noreferrer" class="contact-method">
-            <i class="fab fa-github"></i>
-            <span>github.com/Ahmed-1282</span>
-          </a>
-          <a href="https://medium.com/@ahmedbaig137" target="_blank" rel="noopener noreferrer" class="contact-method">
-            <i class="fab fa-medium"></i>
-            <span>medium.com/@ahmedbaig137</span>
-          </a>
+        <div class="contact-row reveal">
+          <a class="contact-mail" href="mailto:ahmedbaig137@gmail.com">ahmedbaig137@gmail.com</a>
+          <button type="button" class="btn btn-line" id="copy-mail" data-mail="ahmedbaig137@gmail.com">Copy</button>
         </div>
-        <a href="mailto:ahmedbaig137@gmail.com" class="btn btn-primary btn-lg">Say Hello</a>
+        <ul class="contact-links reveal">
+          <li><a href="https://linkedin.com/in/ahmedbaig1282" target="_blank" rel="noopener noreferrer"><span class="mono dim">LinkedIn</span>ahmedbaig1282 ↗</a></li>
+          <li><a href="https://github.com/Ahmed-1282" target="_blank" rel="noopener noreferrer"><span class="mono dim">GitHub</span>Ahmed-1282 ↗</a></li>
+          <li><a href="https://medium.com/@ahmedbaig137" target="_blank" rel="noopener noreferrer"><span class="mono dim">Medium</span>@ahmedbaig137 ↗</a></li>
+          <li><a href="tel:+923345220789"><span class="mono dim">Phone</span>+92 334 5220789</a></li>
+        </ul>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- Lightbox Modal -->
-  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image gallery">
-    <div class="lightbox-overlay"></div>
-    <button class="lightbox-close" aria-label="Close gallery"><i class="fas fa-times"></i></button>
-    <button class="lightbox-prev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
-    <button class="lightbox-next" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
-    <div class="lightbox-content">
-      <div class="lightbox-img-wrapper">
-        <div class="spinner" id="lightbox-spinner"></div>
-        <img id="lightbox-img" src="" alt="" class="loading" />
-      </div>
-    </div>
-    <div class="lightbox-zoom-controls">
-      <button class="lightbox-zoom-btn" id="lb-zoom-in" aria-label="Zoom in"><i class="fas fa-plus"></i></button>
-      <span class="lightbox-zoom-level" id="lb-zoom-level">100%</span>
-      <button class="lightbox-zoom-btn" id="lb-zoom-out" aria-label="Zoom out"><i class="fas fa-minus"></i></button>
-      <button class="lightbox-zoom-btn" id="lb-zoom-reset" aria-label="Reset zoom"><i class="fas fa-compress-arrows-alt"></i></button>
-    </div>
-    <div class="lightbox-counter">
-      <span id="lightbox-current">1</span> / <span id="lightbox-total">1</span>
-    </div>
-    <div class="lightbox-thumbs" id="lightbox-thumbs"></div>
-  </div>
-
-  <!-- Footer -->
-  <footer>
-    <div class="container footer-content">
-      <p class="footer-credit">
-        Designed & Built by <strong>Ahmed Baig</strong>
-      </p>
-      <div class="footer-links">
-        <a href="https://github.com/Ahmed-1282" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-        <a href="https://linkedin.com/in/ahmedbaig1282" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i
-            class="fab fa-linkedin"></i></a>
-        <a href="https://medium.com/@ahmedbaig137" target="_blank" rel="noopener noreferrer" aria-label="Medium"><i class="fab fa-medium"></i></a>
-        <a href="mailto:ahmedbaig137@gmail.com" aria-label="Email"><i class="far fa-envelope"></i></a>
-        <a href="tel:+923345220789" aria-label="Phone"><i class="fas fa-phone-alt"></i></a>
-      </div>
+  <footer class="foot">
+    <div class="wrap foot-in mono dim">
+      <span>&copy; <span id="year">2026</span> Ahmed Baig</span>
+      <span>Designed and built in Islamabad</span>
+      <a href="#">Back to top ↑</a>
     </div>
   </footer>
 
-  <!-- Back to top -->
-  <button id="back-to-top" class="back-to-top" aria-label="Scroll to top">
-    <i class="fas fa-arrow-up"></i>
-  </button>
+  <!-- Gallery -->
+  <dialog id="lightbox" class="lb" aria-label="Project gallery">
+    <div class="lb-bar mono">
+      <span><span id="lb-current">1</span> / <span id="lb-total">1</span></span>
+      <button type="button" id="lb-close" aria-label="Close gallery">Close ✕</button>
+    </div>
+    <div class="lb-stage">
+      <button type="button" class="lb-nav" id="lb-prev" aria-label="Previous image">←</button>
+      <img id="lb-img" src="" alt="" />
+      <button type="button" class="lb-nav" id="lb-next" aria-label="Next image">→</button>
+    </div>
+  </dialog>
 
   <script>
-    document.addEventListener("DOMContentLoaded", function () {
+    (function () {
+      var root = document.documentElement;
+      var $ = function (id) { return document.getElementById(id); };
 
-      // --- Resume Picker (Backend / Full Stack) ---
-      const resumeTrigger = document.getElementById("resume-trigger");
-      const resumePicker = resumeTrigger ? resumeTrigger.closest(".resume-picker") : null;
-      if (resumeTrigger && resumePicker) {
-        const closeResume = () => {
-          resumePicker.classList.remove("open");
-          resumeTrigger.setAttribute("aria-expanded", "false");
-        };
-        resumeTrigger.addEventListener("click", function (e) {
-          e.stopPropagation();
-          const isOpen = resumePicker.classList.toggle("open");
-          resumeTrigger.setAttribute("aria-expanded", isOpen ? "true" : "false");
-        });
-        // Close after choosing, on outside click, or on Escape
-        resumePicker.querySelectorAll(".resume-option").forEach(opt => {
-          opt.addEventListener("click", closeResume);
-        });
-        document.addEventListener("click", function (e) {
-          if (!resumePicker.contains(e.target)) closeResume();
-        });
-        document.addEventListener("keydown", function (e) {
-          if (e.key === "Escape") closeResume();
-        });
-      }
-
-      // --- Smooth Scrolling ---
-      const headerHeight = () => document.getElementById("header").offsetHeight;
-      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener("click", function (e) {
-          e.preventDefault();
-          const href = this.getAttribute("href");
-          if (href === "#" || href === "") {
-            window.scrollTo({ top: 0, behavior: "smooth" });
-          } else {
-            const target = document.getElementById(href.substring(1));
-            if (target) {
-              window.scrollTo({ top: target.offsetTop - headerHeight(), behavior: "smooth" });
-            }
-          }
-          document.body.classList.remove('menu-open');
-        });
-      });
-
-      // --- Header scroll effect + Back to top ---
-      const header = document.getElementById("header");
-      const backToTop = document.getElementById("back-to-top");
-      window.addEventListener("scroll", () => {
-        header.classList.toggle("scrolled", window.scrollY > 50);
-        backToTop.classList.toggle("visible", window.scrollY > 400);
-      });
-      backToTop.addEventListener("click", () => {
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      });
-
-      // --- Mobile menu toggle ---
-      document.getElementById("menu-toggle").addEventListener("click", () => {
-        document.body.classList.toggle("menu-open");
-      });
-
-      // --- Dark Mode ---
-      const themeBtn = document.getElementById("theme-toggle");
-      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-
-      function setTheme(mode) {
-        document.documentElement.setAttribute("data-theme", mode);
-        themeBtn.classList.toggle("dark", mode === "dark");
-      }
-
-      try {
-        const saved = localStorage.getItem("theme");
-        setTheme(saved || (prefersDark ? "dark" : "light"));
-      } catch (e) { setTheme("light"); }
-
-      themeBtn.addEventListener("click", () => {
-        const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-        setTheme(next);
+      // Theme
+      $("theme-toggle").addEventListener("click", function () {
+        var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        root.setAttribute("data-theme", next);
         try { localStorage.setItem("theme", next); } catch (e) { }
+        syncThemeColor();
+      });
+      var syncThemeColor = function () {
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (m) m.setAttribute("content", root.getAttribute("data-theme") === "light" ? "#f4f2ec" : "#0c0c0b");
+      };
+      syncThemeColor();
+
+      // Header state + mobile menu
+      var top = $("top");
+      var menuBtn = $("menu-toggle");
+      var setMenu = function (open) {
+        document.body.classList.toggle("menu-open", open);
+        menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+        menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      };
+      menuBtn.addEventListener("click", function (e) { e.stopPropagation(); setMenu(!document.body.classList.contains("menu-open")); });
+      document.querySelectorAll("#nav a").forEach(function (a) { a.addEventListener("click", function () { setMenu(false); }); });
+      document.addEventListener("click", function (e) {
+        if (document.body.classList.contains("menu-open") && !top.contains(e.target)) setMenu(false);
       });
 
-      // --- Typing Effect ---
-      const titles = ["Software Engineer", "Backend Specialist", "Full Stack Developer", "System Architect"];
-      let titleIdx = 0, charIdx = 0, deleting = false;
-      const typedEl = document.getElementById("typed-text");
-
-      function type() {
-        const current = titles[titleIdx];
-        typedEl.textContent = current.substring(0, charIdx);
-
-        if (!deleting) {
-          charIdx++;
-          if (charIdx > current.length) {
-            deleting = true;
-            setTimeout(type, 2000);
-            return;
-          }
-        } else {
-          charIdx--;
-          if (charIdx === 0) {
-            deleting = false;
-            titleIdx = (titleIdx + 1) % titles.length;
-          }
-        }
-        setTimeout(type, deleting ? 40 : 80);
-      }
-      type();
-
-      // --- Scroll Reveal ---
-      const reveals = document.querySelectorAll(".reveal");
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("revealed");
-            observer.unobserve(entry.target);
-          }
+      // Active nav link: the last section whose top has passed 40% of the viewport
+      var navLinks = [];
+      document.querySelectorAll("#nav a").forEach(function (a) {
+        var sec = $(a.getAttribute("href").slice(1));
+        if (sec) navLinks.push({ a: a, sec: sec });
+      });
+      var spy = function () {
+        var line = window.innerHeight * 0.4, cur = null;
+        navLinks.forEach(function (l) { if (l.sec.getBoundingClientRect().top <= line) cur = l; });
+        var doc = document.documentElement;
+        if (window.scrollY > 8 && window.innerHeight + window.scrollY >= doc.scrollHeight - 4) cur = navLinks[navLinks.length - 1];
+        navLinks.forEach(function (l) {
+          var on = l === cur;
+          l.a.classList.toggle("on", on);
+          if (on) l.a.setAttribute("aria-current", "true"); else l.a.removeAttribute("aria-current");
         });
-      }, { threshold: 0.1, rootMargin: "0px 0px -50px 0px" });
-      reveals.forEach(el => observer.observe(el));
+      };
 
-      // --- Animated Counters ---
-      const counters = document.querySelectorAll(".stat-number");
-      const counterObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            const el = entry.target;
-            const target = parseInt(el.getAttribute("data-count"));
-            let count = 0;
-            const increment = Math.max(1, Math.floor(target / 30));
-            const timer = setInterval(() => {
-              count += increment;
-              if (count >= target) { count = target; clearInterval(timer); }
-              el.textContent = count;
-            }, 50);
-            counterObserver.unobserve(el);
-          }
+      var ticking = false;
+      var onScroll = function () {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(function () {
+          ticking = false;
+          top.classList.toggle("stuck", window.scrollY > 8);
+          spy();
         });
-      }, { threshold: 0.5 });
-      counters.forEach(el => counterObserver.observe(el));
+      };
+      window.addEventListener("scroll", onScroll, { passive: true });
+      window.addEventListener("resize", onScroll, { passive: true });
+      onScroll();
 
-      // --- Lightbox ---
-      const lightbox = document.getElementById("lightbox");
-      const lbImg = document.getElementById("lightbox-img");
-      const lbCurrent = document.getElementById("lightbox-current");
-      const lbTotal = document.getElementById("lightbox-total");
-      const lbThumbs = document.getElementById("lightbox-thumbs");
-      const lbWrapper = lightbox.querySelector(".lightbox-img-wrapper");
-      let lbImages = [];
-      let lbIdx = 0;
-
-      function openLightbox(images, startIdx) {
-        lbImages = images;
-        lbIdx = startIdx || 0;
-        lbTotal.textContent = images.length;
-        lbThumbs.innerHTML = "";
-        images.forEach(function(src, i) {
-          var thumb = document.createElement("img");
-          thumb.src = src;
-          thumb.className = "lightbox-thumb" + (i === lbIdx ? " active" : "");
-          thumb.addEventListener("click", function() { showLbImage(i); });
-          lbThumbs.appendChild(thumb);
-        });
-        showLbImage(lbIdx);
-        lightbox.classList.add("active");
-        document.body.style.overflow = "hidden";
+      // Reveal on scroll
+      var reveals = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+          });
+        }, { threshold: 0.08, rootMargin: "0px 0px -40px 0px" });
+        reveals.forEach(function (el) { io.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add("in"); });
       }
 
-      var lbSpinner = document.getElementById("lightbox-spinner");
+      // Local time in Islamabad
+      var timeEl = $("local-time");
+      var tick = function () {
+        try {
+          timeEl.textContent = "· " + new Date().toLocaleTimeString("en-GB", { timeZone: "Asia/Karachi", hour: "2-digit", minute: "2-digit" }) + " PKT";
+        } catch (e) { timeEl.textContent = ""; }
+      };
+      var schedule = function () {
+        tick();
+        setTimeout(schedule, 60000 - (Date.now() % 60000) + 50);
+      };
+      schedule();
+      document.addEventListener("visibilitychange", function () { if (!document.hidden) tick(); });
+      $("year").textContent = new Date().getFullYear();
 
-      function showLbImage(idx) {
-        lbIdx = idx;
-        lbImg.classList.add("loading");
-        lbSpinner.style.display = "block";
-        lbImg.src = lbImages[idx];
-        lbImg.alt = "Project image " + (idx + 1) + " of " + lbImages.length;
-        lbCurrent.textContent = idx + 1;
-        zoom = 1;
-        lbThumbs.querySelectorAll(".lightbox-thumb").forEach(function(t, i) {
-          t.classList.toggle("active", i === idx);
-        });
-      }
-
-      function closeLightbox() {
-        lightbox.classList.remove("active");
-        document.body.style.overflow = "";
-        zoom = 1;
-        lbImg.style.width = "";
-        lbImg.style.height = "";
-      }
-
-      lightbox.querySelector(".lightbox-close").addEventListener("click", closeLightbox);
-      lightbox.querySelector(".lightbox-overlay").addEventListener("click", closeLightbox);
-      lightbox.querySelector(".lightbox-prev").addEventListener("click", function() {
-        showLbImage(lbIdx > 0 ? lbIdx - 1 : lbImages.length - 1);
+      // Resume picker
+      var picker = $("resume-picker"), trigger = $("resume-trigger");
+      var closePicker = function () { picker.classList.remove("open"); trigger.setAttribute("aria-expanded", "false"); };
+      trigger.addEventListener("click", function (e) {
+        e.stopPropagation();
+        var open = picker.classList.toggle("open");
+        trigger.setAttribute("aria-expanded", open ? "true" : "false");
       });
-      lightbox.querySelector(".lightbox-next").addEventListener("click", function() {
-        showLbImage(lbIdx < lbImages.length - 1 ? lbIdx + 1 : 0);
-      });
+      picker.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", closePicker); });
+      document.addEventListener("click", function (e) { if (!picker.contains(e.target)) closePicker(); });
 
-      // --- Zoom & Pan ---
-      var zoom = 1;
-      var fitZoomLevel = 1;
-      var maxZoom = 1;
-      var zoomStep = 0.25;
-      var zoomLevelEl = document.getElementById("lb-zoom-level");
-
-      function setZoom(newZoom, centerX, centerY) {
-        var oldZoom = zoom;
-        zoom = Math.min(maxZoom, Math.max(fitZoomLevel, newZoom));
-        zoomLevelEl.textContent = Math.round(zoom * 100) + "%";
-
-        // Calculate scroll to keep the point under cursor/finger steady
-        var wrapW = lbWrapper.clientWidth;
-        var wrapH = lbWrapper.clientHeight;
-        var scrollX = lbWrapper.scrollLeft;
-        var scrollY = lbWrapper.scrollTop;
-
-        // Point in content space before zoom
-        var cx = (centerX !== undefined) ? centerX : wrapW / 2;
-        var cy = (centerY !== undefined) ? centerY : wrapH / 2;
-        var pointX = (scrollX + cx) / oldZoom;
-        var pointY = (scrollY + cy) / oldZoom;
-
-        // Apply zoom
-        lbImg.style.width = (lbImg.naturalWidth * zoom) + "px";
-        lbImg.style.height = (lbImg.naturalHeight * zoom) + "px";
-
-        // Scroll so the same point stays under cursor
-        lbWrapper.scrollLeft = pointX * zoom - cx;
-        lbWrapper.scrollTop = pointY * zoom - cy;
-      }
-
-      function resetZoom() {
-        var wrapW = lbWrapper.clientWidth;
-        var wrapH = lbWrapper.clientHeight;
-        var natW = lbImg.naturalWidth || 800;
-        var natH = lbImg.naturalHeight || 600;
-        fitZoomLevel = Math.min(wrapW / natW, wrapH / natH, 1);
-        zoom = fitZoomLevel;
-        zoomLevelEl.textContent = Math.round(zoom * 100) + "%";
-        lbImg.style.width = (natW * zoom) + "px";
-        lbImg.style.height = (natH * zoom) + "px";
-        lbWrapper.scrollLeft = 0;
-        lbWrapper.scrollTop = 0;
-      }
-
-      // Wait for image to load then fit and show
-      lbImg.addEventListener("load", function() {
-        resetZoom();
-        lbImg.classList.remove("loading");
-        lbSpinner.style.display = "none";
+      // Copy email
+      var copyBtn = $("copy-mail");
+      copyBtn.addEventListener("click", function () {
+        var done = function () {
+          copyBtn.textContent = "Copied";
+          setTimeout(function () { copyBtn.textContent = "Copy"; }, 1600);
+        };
+        var fallback = function () {
+          var ta = document.createElement("textarea");
+          ta.value = copyBtn.dataset.mail;
+          ta.setAttribute("readonly", "");
+          ta.style.cssText = "position:fixed;opacity:0;top:0;left:0";
+          document.body.appendChild(ta);
+          ta.select();
+          try { if (document.execCommand("copy")) done(); } catch (e) { }
+          document.body.removeChild(ta);
+        };
+        if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(copyBtn.dataset.mail).then(done, fallback);
+        else fallback();
       });
 
-      // Zoom buttons
-      document.getElementById("lb-zoom-in").addEventListener("click", function() { setZoom(zoom + zoomStep); });
-      document.getElementById("lb-zoom-out").addEventListener("click", function() { setZoom(zoom - zoomStep); });
-      document.getElementById("lb-zoom-reset").addEventListener("click", resetZoom);
-
-      // Scroll wheel zoom (desktop)
-      lbWrapper.addEventListener("wheel", function(e) {
-        e.preventDefault();
-        var rect = lbWrapper.getBoundingClientRect();
-        var cx = e.clientX - rect.left;
-        var cy = e.clientY - rect.top;
-        var delta = e.deltaY > 0 ? -zoomStep : zoomStep;
-        setZoom(zoom + delta, cx, cy);
-      }, { passive: false });
-
-      // Double-click to toggle zoom
-      lbWrapper.addEventListener("dblclick", function(e) {
-        if (zoom > fitZoomLevel) {
-          resetZoom();
-        } else {
-          var rect = lbWrapper.getBoundingClientRect();
-          setZoom(maxZoom, e.clientX - rect.left, e.clientY - rect.top);
-        }
-      });
-
-      // Drag to pan (desktop)
-      var isDragging = false, dragStartX, dragStartY, scrollStartX, scrollStartY;
-      lbWrapper.addEventListener("mousedown", function(e) {
-        if (e.target !== lbImg) return;
-        isDragging = true;
-        dragStartX = e.clientX;
-        dragStartY = e.clientY;
-        scrollStartX = lbWrapper.scrollLeft;
-        scrollStartY = lbWrapper.scrollTop;
-        lbWrapper.style.cursor = "grabbing";
-        e.preventDefault();
-      });
-      document.addEventListener("mousemove", function(e) {
-        if (!isDragging) return;
-        lbWrapper.scrollLeft = scrollStartX - (e.clientX - dragStartX);
-        lbWrapper.scrollTop = scrollStartY - (e.clientY - dragStartY);
-      });
-      document.addEventListener("mouseup", function() {
-        isDragging = false;
-        lbWrapper.style.cursor = "";
-      });
-
-      // Pinch to zoom (mobile)
-      var lastPinchDist = 0;
-      lbWrapper.addEventListener("touchstart", function(e) {
-        if (e.touches.length === 2) {
-          lastPinchDist = Math.hypot(
-            e.touches[0].clientX - e.touches[1].clientX,
-            e.touches[0].clientY - e.touches[1].clientY
-          );
-          e.preventDefault();
-        }
-      }, { passive: false });
-
-      lbWrapper.addEventListener("touchmove", function(e) {
-        if (e.touches.length === 2) {
-          e.preventDefault();
-          var dist = Math.hypot(
-            e.touches[0].clientX - e.touches[1].clientX,
-            e.touches[0].clientY - e.touches[1].clientY
-          );
-          var delta = (dist - lastPinchDist) * 0.008;
-          var rect = lbWrapper.getBoundingClientRect();
-          var cx = ((e.touches[0].clientX + e.touches[1].clientX) / 2) - rect.left;
-          var cy = ((e.touches[0].clientY + e.touches[1].clientY) / 2) - rect.top;
-          setZoom(zoom + delta, cx, cy);
-          lastPinchDist = dist;
-        }
-      }, { passive: false });
-
-      // Keyboard
-      document.addEventListener("keydown", function(e) {
-        if (!lightbox.classList.contains("active")) return;
-        if (e.key === "Escape") closeLightbox();
-        if (e.key === "ArrowLeft") showLbImage(lbIdx > 0 ? lbIdx - 1 : lbImages.length - 1);
-        if (e.key === "ArrowRight") showLbImage(lbIdx < lbImages.length - 1 ? lbIdx + 1 : 0);
-        if (e.key === "+" || e.key === "=") setZoom(zoom + zoomStep);
-        if (e.key === "-") setZoom(zoom - zoomStep);
-        if (e.key === "0") resetZoom();
-      });
-
-      // Bind gallery buttons
-      document.querySelectorAll(".btn-view-gallery").forEach(function(btn) {
-        if (btn.tagName === "A") return; // skip PDF links
-        btn.addEventListener("click", function() {
-          var card = btn.closest(".project-card");
-          var data = card.getAttribute("data-images");
-          if (data) {
-            openLightbox(JSON.parse(data), 0);
-          }
+      // Gallery
+      var lb = $("lightbox"), lbImg = $("lb-img");
+      var shots = [], idx = 0;
+      var show = function (i) {
+        idx = (i + shots.length) % shots.length;
+        lbImg.src = shots[idx];
+        lbImg.alt = "Project screenshot " + (idx + 1) + " of " + shots.length;
+        $("lb-current").textContent = idx + 1;
+      };
+      document.querySelectorAll("[data-gallery]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          shots = JSON.parse(btn.getAttribute("data-gallery"));
+          $("lb-total").textContent = shots.length;
+          lb.classList.toggle("single", shots.length < 2);
+          show(0);
+          if (lb.showModal) lb.showModal(); else lb.setAttribute("open", "");
+          root.classList.add("lb-open");
         });
       });
+      var closeLb = function () { if (lb.close) lb.close(); else lb.removeAttribute("open"); root.classList.remove("lb-open"); };
+      lb.addEventListener("close", function () { root.classList.remove("lb-open"); });
+      var sx = null;
+      lb.addEventListener("touchstart", function (e) { sx = e.touches[0].clientX; }, { passive: true });
+      lb.addEventListener("touchend", function (e) {
+        if (sx === null || shots.length < 2) return;
+        var dx = e.changedTouches[0].clientX - sx;
+        sx = null;
+        if (Math.abs(dx) > 50) show(idx + (dx < 0 ? 1 : -1));
+      }, { passive: true });
 
-
-    });
+      // Project index: collapsed on small screens
+      var list = document.querySelector(".index");
+      if (list && list.children.length > 6) {
+        list.classList.add("collapsed");
+        var moreBtn = document.createElement("button");
+        moreBtn.type = "button";
+        moreBtn.className = "btn btn-line index-more";
+        moreBtn.textContent = "Show all " + list.children.length + " projects";
+        moreBtn.addEventListener("click", function () { list.classList.remove("collapsed"); });
+        list.insertAdjacentElement("afterend", moreBtn);
+      }
+      $("lb-close").addEventListener("click", closeLb);
+      $("lb-prev").addEventListener("click", function () { show(idx - 1); });
+      $("lb-next").addEventListener("click", function () { show(idx + 1); });
+      lb.addEventListener("click", function (e) { if (e.target === lb) closeLb(); });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") { closePicker(); setMenu(false); }
+        if (!lb.open) return;
+        if (e.key === "ArrowLeft") show(idx - 1);
+        if (e.key === "ArrowRight") show(idx + 1);
+      });
+    })();
   </script>
 
-  <!-- GitHub Contributions Chart -->
+  <!-- GitHub contributions -->
   <script>
-    (function() {
-      var USERNAME = "Ahmed-1282";
-      var API = "https://github-contributions-api.jogruber.de/v4/" + USERNAME + "?y=all";
-
+    (function () {
+      var USER = "Ahmed-1282";
       var grid = document.getElementById("gh-grid");
       var months = document.getElementById("gh-months");
       var tabs = document.getElementById("gh-year-tabs");
       var totalEl = document.getElementById("gh-total");
-      var yearsEl = document.getElementById("gh-years");
-      var tooltip = document.getElementById("gh-tooltip");
-
+      var labelEl = document.getElementById("gh-total-label");
+      var tip = document.getElementById("gh-tooltip");
       if (!grid) return;
 
-      function fmtNum(n) { return n.toLocaleString("en-US"); }
+      function day(iso) { return new Date(iso + "T00:00:00"); }
 
-      function fmtDate(iso) {
-        var d = new Date(iso + "T00:00:00");
-        return d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
-      }
-
-      function showTooltip(e, contribs, iso) {
-        var txt = (contribs === 0 ? "No contributions" : contribs + " contribution" + (contribs === 1 ? "" : "s")) + " on " + fmtDate(iso);
-        tooltip.textContent = txt;
-        tooltip.classList.add("show");
-        var wrap = tooltip.offsetParent || tooltip.parentElement;
-        var wrapRect = wrap.getBoundingClientRect();
-        var cellRect = e.target.getBoundingClientRect();
-        tooltip.style.left = (cellRect.left - wrapRect.left + cellRect.width / 2) + "px";
-        tooltip.style.top = (cellRect.top - wrapRect.top) + "px";
-      }
-      function hideTooltip() { tooltip.classList.remove("show"); }
-
-      function renderYear(contributions) {
+      function render(year, days) {
         grid.innerHTML = "";
         months.innerHTML = "";
+        var lead = day(days[0].date).getDay();
+        var weeks = Math.ceil((lead + days.length) / 7);
+        grid.style.gridTemplateColumns = "repeat(" + weeks + ", 1fr)";
+        months.style.gridTemplateColumns = "repeat(" + weeks + ", 1fr)";
 
-        if (!contributions.length) return;
-
-        var first = new Date(contributions[0].date + "T00:00:00");
-        var leadPad = first.getDay(); // 0=Sun
-        var totalCells = leadPad + contributions.length;
-        var totalWeeks = Math.ceil(totalCells / 7);
-
-        grid.style.setProperty("--weeks", totalWeeks);
-        grid.style.gridTemplateColumns = "repeat(" + totalWeeks + ", minmax(0, 1fr))";
-
-        for (var i = 0; i < leadPad; i++) {
+        for (var i = 0; i < lead; i++) {
           var pad = document.createElement("span");
-          pad.className = "activity-cell";
-          pad.style.visibility = "hidden";
+          pad.className = "gh-cell gh-pad";
           grid.appendChild(pad);
         }
 
-        var monthLabels = [];
-        var prevMonth = -1;
-
-        contributions.forEach(function(day, idx) {
-          var d = new Date(day.date + "T00:00:00");
-          var absIdx = leadPad + idx;
-          var weekCol = Math.floor(absIdx / 7) + 1; // 1-based grid column
-
+        var sum = 0, prevMonth = -1, lastCol = -9;
+        days.forEach(function (d, n) {
+          sum += d.count;
           var cell = document.createElement("span");
-          cell.className = "activity-cell";
-          cell.setAttribute("data-level", day.level != null ? day.level : 0);
-          cell.setAttribute("data-count", day.count);
-          cell.setAttribute("data-date", day.date);
-          cell.addEventListener("mouseenter", function(e) { showTooltip(e, day.count, day.date); });
-          cell.addEventListener("mouseleave", hideTooltip);
+          cell.className = "gh-cell";
+          cell.setAttribute("data-level", d.level || 0);
+          var date = day(d.date);
+          var text = (d.count === 0 ? "No contributions" : d.count + " contribution" + (d.count === 1 ? "" : "s")) +
+            " on " + date.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+          var showTip = function () {
+            tip.textContent = text;
+            var wrap = tip.parentElement.getBoundingClientRect();
+            var r = cell.getBoundingClientRect();
+            var half = tip.offsetWidth / 2 + 2;
+            var x = r.left - wrap.left + r.width / 2;
+            var view = tip.parentElement.parentElement;
+            var lo = view.scrollLeft + half, hi = view.scrollLeft + view.clientWidth - half;
+            tip.style.left = Math.max(lo, Math.min(hi, x)) + "px";
+            tip.style.top = (r.top - wrap.top) + "px";
+            tip.classList.add("show");
+          };
+          cell.addEventListener("mouseenter", showTip);
+          cell.addEventListener("click", showTip);
+          cell.addEventListener("mouseleave", function () { tip.classList.remove("show"); });
           grid.appendChild(cell);
 
-          var m = d.getMonth();
-          if (m !== prevMonth) {
-            // Record first week where this month appears; skip if too close to previous label
-            var last = monthLabels[monthLabels.length - 1];
-            if (!last || weekCol - last.col >= 3) {
-              monthLabels.push({ col: weekCol, name: d.toLocaleString("en-US", { month: "short" }) });
+          var col = Math.floor((lead + n) / 7) + 1;
+          if (date.getMonth() !== prevMonth) {
+            prevMonth = date.getMonth();
+            if (col - lastCol >= 3) {
+              var m = document.createElement("span");
+              m.textContent = date.toLocaleString("en-US", { month: "short" });
+              m.style.gridColumn = col;
+              months.appendChild(m);
+              lastCol = col;
             }
-            prevMonth = m;
           }
         });
 
-        var monthsInner = document.createElement("div");
-        monthsInner.className = "activity-months-inner";
-        monthsInner.style.gridTemplateColumns = "repeat(" + totalWeeks + ", minmax(0, 1fr))";
-        monthLabels.forEach(function(ml) {
-          var label = document.createElement("span");
-          label.textContent = ml.name;
-          label.style.gridColumn = ml.col;
-          monthsInner.appendChild(label);
-        });
-        months.appendChild(monthsInner);
-      }
-
-      function updateTotal(contribs) {
-        var sum = contribs.reduce(function(s, d) { return s + d.count; }, 0);
-        totalEl.textContent = fmtNum(sum);
-        var lbl = document.getElementById("gh-total-label");
-        if (lbl && contribs.length) {
-          lbl.textContent = "contributions in " + contribs[0].date.slice(0, 4);
-        }
-      }
-
-      function setActiveTab(year) {
-        Array.prototype.forEach.call(tabs.children, function(btn) {
-          btn.classList.toggle("active", btn.dataset.year === String(year));
+        var sc = grid.closest(".gh-scroll");
+        if (sc) sc.scrollLeft = year === String(new Date().getFullYear()) ? sc.scrollWidth : 0;
+        totalEl.textContent = sum.toLocaleString("en-US");
+        labelEl.textContent = "contributions in " + year;
+        Array.prototype.forEach.call(tabs.children, function (b) {
+          var on = b.dataset.year === year;
+          b.classList.toggle("on", on);
+          b.setAttribute("aria-selected", on ? "true" : "false");
         });
       }
 
-      fetch(API)
-        .then(function(r) { if (!r.ok) throw new Error("API " + r.status); return r.json(); })
-        .then(function(data) {
+      fetch("https://github-contributions-api.jogruber.de/v4/" + USER + "?y=all")
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (data) {
           var byYear = {};
-          data.contributions.forEach(function(d) {
+          data.contributions.forEach(function (d) {
             var y = d.date.slice(0, 4);
-            if (!byYear[y]) byYear[y] = [];
-            byYear[y].push(d);
+            (byYear[y] = byYear[y] || []).push(d);
           });
-
-          var years = Object.keys(byYear).sort(function(a, b) { return b.localeCompare(a); });
-          var total = data.total && data.total.total != null
-            ? data.total.total
-            : data.contributions.reduce(function(s, d) { return s + d.count; }, 0);
-
-          totalEl.textContent = fmtNum(total);
-          yearsEl.textContent = years.length;
-
-          tabs.innerHTML = "";
-          years.forEach(function(y, i) {
-            var btn = document.createElement("button");
-            btn.className = "activity-year-tab" + (i === 0 ? " active" : "");
-            btn.dataset.year = y;
-            btn.textContent = y;
-            btn.addEventListener("click", function() {
-              setActiveTab(y);
-              renderYear(byYear[y]);
-              updateTotal(byYear[y]);
-            });
-            tabs.appendChild(btn);
+          var now = new Date();
+          var today = now.getFullYear() + "-" + ("0" + (now.getMonth() + 1)).slice(-2) + "-" + ("0" + now.getDate()).slice(-2);
+          Object.keys(byYear).forEach(function (y) {
+            byYear[y] = byYear[y].filter(function (d) { return d.date <= today; });
+            if (!byYear[y].length) delete byYear[y];
           });
-
-          if (years.length) {
-            renderYear(byYear[years[0]]);
-            updateTotal(byYear[years[0]]);
-          }
+          document.addEventListener("click", function (e) {
+            if (!e.target.classList || !e.target.classList.contains("gh-cell")) tip.classList.remove("show");
+          });
+          var years = Object.keys(byYear).sort().reverse();
+          years.forEach(function (y) {
+            byYear[y].sort(function (a, b) { return a.date < b.date ? -1 : 1; });
+            var b = document.createElement("button");
+            b.type = "button";
+            b.className = "mono";
+            b.setAttribute("role", "tab");
+            b.dataset.year = y;
+            b.textContent = y;
+            b.addEventListener("click", function () { render(y, byYear[y]); });
+            tabs.appendChild(b);
+          });
+          if (years.length) render(years[0], byYear[years[0]]);
         })
-        .catch(function(err) {
-          grid.innerHTML = '<span style="grid-column:1/-1;grid-row:1/-1;color:var(--text-muted);font-family:var(--mono);font-size:.8rem;padding:20px;">Unable to load contributions. <a href="https://github.com/' + USERNAME + '" target="_blank" style="color:var(--accent)">View on GitHub</a></span>';
-          totalEl.textContent = "—";
-          yearsEl.textContent = "—";
+        .catch(function () {
+          document.getElementById("activity").classList.add("gh-failed");
+          totalEl.textContent = "";
+          labelEl.textContent = "Activity could not be loaded right now";
         });
     })();
   </script>
